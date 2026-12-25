@@ -1,0 +1,3452 @@
+[
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "codecrafters-io__build-your-own-x",
+    "fullName": "codecrafters-io/build-your-own-x",
+    "htmlUrl": "https://github.com/codecrafters-io/build-your-own-x",
+    "subject": "教育 / 精選資源",
+    "useCase": "技術教程、面試與 Awesome 清單",
+    "company": "codecrafters-io",
+    "language": "Markdown",
+    "changeType": "added",
+    "summary": "新收錄開源項目（教育 / 精選資源 · codecrafters-io · ★ 570,958）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "codecrafters-io/build-your-own-x"
+      }
+    ],
+    "stars": 570958,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "sindresorhus__awesome",
+    "fullName": "sindresorhus/awesome",
+    "htmlUrl": "https://github.com/sindresorhus/awesome",
+    "subject": "教育 / 精選資源",
+    "useCase": "技術教程、面試與 Awesome 清單",
+    "company": "獨立開發者 / 社群",
+    "language": "Unknown",
+    "changeType": "added",
+    "summary": "新收錄開源項目（教育 / 精選資源 · 獨立開發者 / 社群 · ★ 558,111）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "sindresorhus/awesome"
+      }
+    ],
+    "stars": 558111,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "morluto__rea",
+    "fullName": "morluto/rea",
+    "htmlUrl": "https://github.com/morluto/rea",
+    "subject": "軟件開發 / 全端",
+    "useCase": "前端框架與 UI 元件",
+    "company": "獨立開發者 / 社群",
+    "language": "TypeScript",
+    "changeType": "added",
+    "summary": "新收錄開源項目（軟件開發 / 全端 · 獨立開發者 / 社群 · ★ 510,117）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "morluto/rea"
+      }
+    ],
+    "stars": 510117,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "public-apis__public-apis",
+    "fullName": "public-apis/public-apis",
+    "htmlUrl": "https://github.com/public-apis/public-apis",
+    "subject": "軟件開發 / 全端",
+    "useCase": "後端與 API 框架",
+    "company": "public-apis",
+    "language": "Python",
+    "changeType": "added",
+    "summary": "新收錄開源項目（軟件開發 / 全端 · public-apis · ★ 506,216）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "public-apis/public-apis"
+      }
+    ],
+    "stars": 506216,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "freecodecamp__freecodecamp",
+    "fullName": "freeCodeCamp/freeCodeCamp",
+    "htmlUrl": "https://github.com/freeCodeCamp/freeCodeCamp",
+    "subject": "教育 / 精選資源",
+    "useCase": "技術教程、面試與 Awesome 清單",
+    "company": "freeCodeCamp",
+    "language": "TypeScript",
+    "changeType": "added",
+    "summary": "新收錄開源項目（教育 / 精選資源 · freeCodeCamp · ★ 460,545）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "freeCodeCamp/freeCodeCamp"
+      }
+    ],
+    "stars": 460545,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "ebookfoundation__free-programming-books",
+    "fullName": "EbookFoundation/free-programming-books",
+    "htmlUrl": "https://github.com/EbookFoundation/free-programming-books",
+    "subject": "教育 / 精選資源",
+    "useCase": "技術教程、面試與 Awesome 清單",
+    "company": "EbookFoundation",
+    "language": "Python",
+    "changeType": "added",
+    "summary": "新收錄開源項目（教育 / 精選資源 · EbookFoundation · ★ 404,311）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "EbookFoundation/free-programming-books"
+      }
+    ],
+    "stars": 404311,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "openclaw__openclaw",
+    "fullName": "openclaw/openclaw",
+    "htmlUrl": "https://github.com/openclaw/openclaw",
+    "subject": "軟件開發 / 全端",
+    "useCase": "前端框架與 UI 元件",
+    "company": "openclaw",
+    "language": "TypeScript",
+    "changeType": "added",
+    "summary": "新收錄開源項目（軟件開發 / 全端 · openclaw · ★ 396,759）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "openclaw/openclaw"
+      }
+    ],
+    "stars": 396759,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "donnemartin__system-design-primer",
+    "fullName": "donnemartin/system-design-primer",
+    "htmlUrl": "https://github.com/donnemartin/system-design-primer",
+    "subject": "教育 / 精選資源",
+    "useCase": "技術教程、面試與 Awesome 清單",
+    "company": "獨立開發者 / 社群",
+    "language": "Python",
+    "changeType": "added",
+    "summary": "新收錄開源項目（教育 / 精選資源 · 獨立開發者 / 社群 · ★ 381,406）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "donnemartin/system-design-primer"
+      }
+    ],
+    "stars": 381406,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "nilbuild__developer-roadmap",
+    "fullName": "nilbuild/developer-roadmap",
+    "htmlUrl": "https://github.com/nilbuild/developer-roadmap",
+    "subject": "教育 / 精選資源",
+    "useCase": "技術教程、面試與 Awesome 清單",
+    "company": "獨立開發者 / 社群",
+    "language": "TypeScript",
+    "changeType": "added",
+    "summary": "新收錄開源項目（教育 / 精選資源 · 獨立開發者 / 社群 · ★ 374,535）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "nilbuild/developer-roadmap"
+      }
+    ],
+    "stars": 374535,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "jwasham__coding-interview-university",
+    "fullName": "jwasham/coding-interview-university",
+    "htmlUrl": "https://github.com/jwasham/coding-interview-university",
+    "subject": "教育 / 精選資源",
+    "useCase": "技術教程、面試與 Awesome 清單",
+    "company": "獨立開發者 / 社群",
+    "language": "Unknown",
+    "changeType": "added",
+    "summary": "新收錄開源項目（教育 / 精選資源 · 獨立開發者 / 社群 · ★ 366,118）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "jwasham/coding-interview-university"
+      }
+    ],
+    "stars": 366118,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "mattpocock__skills",
+    "fullName": "mattpocock/skills",
+    "htmlUrl": "https://github.com/mattpocock/skills",
+    "subject": "雲端 / DevOps / 基礎設施",
+    "useCase": "CI/CD 與自動化運維",
+    "company": "獨立開發者 / 社群",
+    "language": "Shell",
+    "changeType": "added",
+    "summary": "新收錄開源項目（雲端 / DevOps / 基礎設施 · 獨立開發者 / 社群 · ★ 357,049）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "mattpocock/skills"
+      }
+    ],
+    "stars": 357049,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "awesome-selfhosted__awesome-selfhosted",
+    "fullName": "awesome-selfhosted/awesome-selfhosted",
+    "htmlUrl": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+    "subject": "教育 / 精選資源",
+    "useCase": "技術教程、面試與 Awesome 清單",
+    "company": "awesome-selfhosted",
+    "language": "Unknown",
+    "changeType": "added",
+    "summary": "新收錄開源項目（教育 / 精選資源 · awesome-selfhosted · ★ 349,559）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "awesome-selfhosted/awesome-selfhosted"
+      }
+    ],
+    "stars": 349559,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "obra__superpowers",
+    "fullName": "obra/superpowers",
+    "htmlUrl": "https://github.com/obra/superpowers",
+    "subject": "AI / LLM / ML",
+    "useCase": "AI Agent 與工作流",
+    "company": "獨立開發者 / 社群",
+    "language": "Shell",
+    "changeType": "added",
+    "summary": "新收錄開源項目（AI / LLM / ML · 獨立開發者 / 社群 · ★ 343,397）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "obra/superpowers"
+      }
+    ],
+    "stars": 343397,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "vinta__awesome-python",
+    "fullName": "vinta/awesome-python",
+    "htmlUrl": "https://github.com/vinta/awesome-python",
+    "subject": "教育 / 精選資源",
+    "useCase": "技術教程、面試與 Awesome 清單",
+    "company": "獨立開發者 / 社群",
+    "language": "Python",
+    "changeType": "added",
+    "summary": "新收錄開源項目（教育 / 精選資源 · 獨立開發者 / 社群 · ★ 342,251）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "vinta/awesome-python"
+      }
+    ],
+    "stars": 342251,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "affaan-m__ecc",
+    "fullName": "affaan-m/ECC",
+    "htmlUrl": "https://github.com/affaan-m/ECC",
+    "subject": "AI / LLM / ML",
+    "useCase": "AI Agent 與工作流",
+    "company": "獨立開發者 / 社群",
+    "language": "JavaScript",
+    "changeType": "added",
+    "summary": "新收錄開源項目（AI / LLM / ML · 獨立開發者 / 社群 · ★ 328,292）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "affaan-m/ECC"
+      }
+    ],
+    "stars": 328292,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "deepseek-ai__deepseek-harness",
+    "fullName": "deepseek-ai/deepseek-harness",
+    "htmlUrl": "https://github.com/deepseek-ai/deepseek-harness",
+    "subject": "AI / LLM / ML",
+    "useCase": "AI Agent 與工作流",
+    "company": "DeepSeek",
+    "language": "TypeScript",
+    "changeType": "added",
+    "summary": "新收錄開源項目（AI / LLM / ML · DeepSeek · ★ 299,942）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "deepseek-ai/deepseek-harness"
+      }
+    ],
+    "stars": 299942,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "practical-tutorials__project-based-learning",
+    "fullName": "practical-tutorials/project-based-learning",
+    "htmlUrl": "https://github.com/practical-tutorials/project-based-learning",
+    "subject": "教育 / 精選資源",
+    "useCase": "技術教程、面試與 Awesome 清單",
+    "company": "practical-tutorials",
+    "language": "Python",
+    "changeType": "added",
+    "summary": "新收錄開源項目（教育 / 精選資源 · practical-tutorials · ★ 292,247）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "practical-tutorials/project-based-learning"
+      }
+    ],
+    "stars": 292247,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "996icu__996.icu",
+    "fullName": "996icu/996.ICU",
+    "htmlUrl": "https://github.com/996icu/996.ICU",
+    "subject": "軟件開發 / 全端",
+    "useCase": "開發者 CLI 與編輯器",
+    "company": "獨立開發者 / 社群",
+    "language": "Unknown",
+    "changeType": "added",
+    "summary": "新收錄開源項目（軟件開發 / 全端 · 獨立開發者 / 社群 · ★ 277,187）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "996icu/996.ICU"
+      }
+    ],
+    "stars": 277187,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "nousresearch__hermes-agent",
+    "fullName": "NousResearch/hermes-agent",
+    "htmlUrl": "https://github.com/NousResearch/hermes-agent",
+    "subject": "AI / LLM / ML",
+    "useCase": "AI Agent 與工作流",
+    "company": "NousResearch",
+    "language": "Python",
+    "changeType": "added",
+    "summary": "新收錄開源項目（AI / LLM / ML · NousResearch · ★ 276,030）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "NousResearch/hermes-agent"
+      }
+    ],
+    "stars": 276030,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "trimstray__the-book-of-secret-knowledge",
+    "fullName": "trimstray/the-book-of-secret-knowledge",
+    "htmlUrl": "https://github.com/trimstray/the-book-of-secret-knowledge",
+    "subject": "教育 / 精選資源",
+    "useCase": "技術教程、面試與 Awesome 清單",
+    "company": "獨立開發者 / 社群",
+    "language": "Unknown",
+    "changeType": "added",
+    "summary": "新收錄開源項目（教育 / 精選資源 · 獨立開發者 / 社群 · ★ 268,638）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "trimstray/the-book-of-secret-knowledge"
+      }
+    ],
+    "stars": 268638,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "torvalds__linux",
+    "fullName": "torvalds/linux",
+    "htmlUrl": "https://github.com/torvalds/linux",
+    "subject": "網絡安全 / 系統底層",
+    "useCase": "作業系統與核心",
+    "company": "Linux Foundation",
+    "language": "C",
+    "changeType": "added",
+    "summary": "新收錄開源項目（網絡安全 / 系統底層 · Linux Foundation · ★ 257,781）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "torvalds/linux"
+      }
+    ],
+    "stars": 257781,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "react__react",
+    "fullName": "react/react",
+    "htmlUrl": "https://github.com/react/react",
+    "subject": "軟件開發 / 全端",
+    "useCase": "前端框架與 UI 元件",
+    "company": "react",
+    "language": "JavaScript",
+    "changeType": "added",
+    "summary": "新收錄開源項目（軟件開發 / 全端 · react · ★ 251,564）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "react/react"
+      }
+    ],
+    "stars": 251564,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "multica-ai__andrej-karpathy-skills",
+    "fullName": "multica-ai/andrej-karpathy-skills",
+    "htmlUrl": "https://github.com/multica-ai/andrej-karpathy-skills",
+    "subject": "AI / LLM / ML",
+    "useCase": "AI Agent 與工作流",
+    "company": "multica-ai",
+    "language": "Unknown",
+    "changeType": "added",
+    "summary": "新收錄開源項目（AI / LLM / ML · multica-ai · ★ 243,057）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "multica-ai/andrej-karpathy-skills"
+      }
+    ],
+    "stars": 243057,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "anomalyco__opencode",
+    "fullName": "anomalyco/opencode",
+    "htmlUrl": "https://github.com/anomalyco/opencode",
+    "subject": "軟件開發 / 全端",
+    "useCase": "開發者 CLI 與編輯器",
+    "company": "anomalyco",
+    "language": "Rust",
+    "changeType": "added",
+    "summary": "新收錄開源項目（軟件開發 / 全端 · anomalyco · ★ 236,077）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "anomalyco/opencode"
+      }
+    ],
+    "stars": 236077,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "thealgorithms__python",
+    "fullName": "TheAlgorithms/Python",
+    "htmlUrl": "https://github.com/TheAlgorithms/Python",
+    "subject": "教育 / 精選資源",
+    "useCase": "技術教程、面試與 Awesome 清單",
+    "company": "TheAlgorithms",
+    "language": "Python",
+    "changeType": "added",
+    "summary": "新收錄開源項目（教育 / 精選資源 · TheAlgorithms · ★ 226,974）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "TheAlgorithms/Python"
+      }
+    ],
+    "stars": 226974,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "firecrawl__firecrawl",
+    "fullName": "firecrawl/firecrawl",
+    "htmlUrl": "https://github.com/firecrawl/firecrawl",
+    "subject": "AI / LLM / ML",
+    "useCase": "LLM 模型與推論",
+    "company": "firecrawl",
+    "language": "TypeScript",
+    "changeType": "added",
+    "summary": "新收錄開源項目（AI / LLM / ML · firecrawl · ★ 223,799）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "firecrawl/firecrawl"
+      }
+    ],
+    "stars": 223799,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "dietrichgebert__ponytail",
+    "fullName": "DietrichGebert/ponytail",
+    "htmlUrl": "https://github.com/DietrichGebert/ponytail",
+    "subject": "AI / LLM / ML",
+    "useCase": "AI Agent 與工作流",
+    "company": "獨立開發者 / 社群",
+    "language": "JavaScript",
+    "changeType": "added",
+    "summary": "新收錄開源項目（AI / LLM / ML · 獨立開發者 / 社群 · ★ 219,401）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "DietrichGebert/ponytail"
+      }
+    ],
+    "stars": 219401,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "yt-dlp__yt-dlp",
+    "fullName": "yt-dlp/yt-dlp",
+    "htmlUrl": "https://github.com/yt-dlp/yt-dlp",
+    "subject": "遊戲 / 圖形與多媒體",
+    "useCase": "音視頻與圖像處理",
+    "company": "yt-dlp",
+    "language": "Python",
+    "changeType": "added",
+    "summary": "新收錄開源項目（遊戲 / 圖形與多媒體 · yt-dlp · ★ 218,160）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "yt-dlp/yt-dlp"
+      }
+    ],
+    "stars": 218160,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "n8n-io__n8n",
+    "fullName": "n8n-io/n8n",
+    "htmlUrl": "https://github.com/n8n-io/n8n",
+    "subject": "設計 / 生產力 / 商業應用",
+    "useCase": "商業應用、ERP 與低代碼",
+    "company": "n8n",
+    "language": "TypeScript",
+    "changeType": "added",
+    "summary": "新收錄開源項目（設計 / 生產力 / 商業應用 · n8n · ★ 215,445）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "n8n-io/n8n"
+      }
+    ],
+    "stars": 215445,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "ossu__computer-science",
+    "fullName": "ossu/computer-science",
+    "htmlUrl": "https://github.com/ossu/computer-science",
+    "subject": "教育 / 精選資源",
+    "useCase": "技術教程、面試與 Awesome 清單",
+    "company": "ossu",
+    "language": "HTML",
+    "changeType": "added",
+    "summary": "新收錄開源項目（教育 / 精選資源 · ossu · ★ 213,986）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "ossu/computer-science"
+      }
+    ],
+    "stars": 213986,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "digitalplatdev__freedomain",
+    "fullName": "DigitalPlatDev/FreeDomain",
+    "htmlUrl": "https://github.com/DigitalPlatDev/FreeDomain",
+    "subject": "教育 / 精選資源",
+    "useCase": "技術教程、面試與 Awesome 清單",
+    "company": "DigitalPlatDev",
+    "language": "Markdown",
+    "changeType": "added",
+    "summary": "新收錄開源項目（教育 / 精選資源 · DigitalPlatDev · ★ 212,320）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "DigitalPlatDev/FreeDomain"
+      }
+    ],
+    "stars": 212320,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "anthropics__skills",
+    "fullName": "anthropics/skills",
+    "htmlUrl": "https://github.com/anthropics/skills",
+    "subject": "軟件開發 / 全端",
+    "useCase": "開發者 CLI 與編輯器",
+    "company": "Anthropic",
+    "language": "Python",
+    "changeType": "added",
+    "summary": "新收錄開源項目（軟件開發 / 全端 · Anthropic · ★ 211,989）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "anthropics/skills"
+      }
+    ],
+    "stars": 211989,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "stablyai__orca",
+    "fullName": "stablyai/orca",
+    "htmlUrl": "https://github.com/stablyai/orca",
+    "subject": "AI / LLM / ML",
+    "useCase": "AI Agent 與工作流",
+    "company": "stablyai",
+    "language": "TypeScript",
+    "changeType": "added",
+    "summary": "新收錄開源項目（AI / LLM / ML · stablyai · ★ 211,534）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "stablyai/orca"
+      }
+    ],
+    "stars": 211534,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "vuejs__vue",
+    "fullName": "vuejs/vue",
+    "htmlUrl": "https://github.com/vuejs/vue",
+    "subject": "軟件開發 / 全端",
+    "useCase": "前端框架與 UI 元件",
+    "company": "Vue.js",
+    "language": "TypeScript",
+    "changeType": "added",
+    "summary": "新收錄開源項目（軟件開發 / 全端 · Vue.js · ★ 210,480）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "vuejs/vue"
+      }
+    ],
+    "stars": 210480,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "massgravel__microsoft-activation-scripts",
+    "fullName": "massgravel/Microsoft-Activation-Scripts",
+    "htmlUrl": "https://github.com/massgravel/Microsoft-Activation-Scripts",
+    "subject": "軟件開發 / 全端",
+    "useCase": "開發者 CLI 與編輯器",
+    "company": "massgravel",
+    "language": "Batchfile",
+    "changeType": "added",
+    "summary": "新收錄開源項目（軟件開發 / 全端 · massgravel · ★ 204,469）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "massgravel/Microsoft-Activation-Scripts"
+      }
+    ],
+    "stars": 204469,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "microsoft__markitdown",
+    "fullName": "microsoft/markitdown",
+    "htmlUrl": "https://github.com/microsoft/markitdown",
+    "subject": "AI / LLM / ML",
+    "useCase": "AI Agent 與工作流",
+    "company": "Microsoft",
+    "language": "Python",
+    "changeType": "added",
+    "summary": "新收錄開源項目（AI / LLM / ML · Microsoft · ★ 204,300）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "microsoft/markitdown"
+      }
+    ],
+    "stars": 204300,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "avelino__awesome-go",
+    "fullName": "avelino/awesome-go",
+    "htmlUrl": "https://github.com/avelino/awesome-go",
+    "subject": "教育 / 精選資源",
+    "useCase": "技術教程、面試與 Awesome 清單",
+    "company": "獨立開發者 / 社群",
+    "language": "Go",
+    "changeType": "added",
+    "summary": "新收錄開源項目（教育 / 精選資源 · 獨立開發者 / 社群 · ★ 201,650）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "avelino/awesome-go"
+      }
+    ],
+    "stars": 201650,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "tensorflow__tensorflow",
+    "fullName": "tensorflow/tensorflow",
+    "htmlUrl": "https://github.com/tensorflow/tensorflow",
+    "subject": "AI / LLM / ML",
+    "useCase": "深度學習與訓練框架",
+    "company": "Google",
+    "language": "C++",
+    "changeType": "added",
+    "summary": "新收錄開源項目（AI / LLM / ML · Google · ★ 200,266）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "tensorflow/tensorflow"
+      }
+    ],
+    "stars": 200266,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "521xueweihan__hellogithub",
+    "fullName": "521xueweihan/HelloGitHub",
+    "htmlUrl": "https://github.com/521xueweihan/HelloGitHub",
+    "subject": "教育 / 精選資源",
+    "useCase": "技術教程、面試與 Awesome 清單",
+    "company": "獨立開發者 / 社群",
+    "language": "Python",
+    "changeType": "added",
+    "summary": "新收錄開源項目（教育 / 精選資源 · 獨立開發者 / 社群 · ★ 197,944）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "521xueweihan/HelloGitHub"
+      }
+    ],
+    "stars": 197944,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "trekhleb__javascript-algorithms",
+    "fullName": "trekhleb/javascript-algorithms",
+    "htmlUrl": "https://github.com/trekhleb/javascript-algorithms",
+    "subject": "教育 / 精選資源",
+    "useCase": "技術教程、面試與 Awesome 清單",
+    "company": "獨立開發者 / 社群",
+    "language": "JavaScript",
+    "changeType": "added",
+    "summary": "新收錄開源項目（教育 / 精選資源 · 獨立開發者 / 社群 · ★ 196,792）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "trekhleb/javascript-algorithms"
+      }
+    ],
+    "stars": 196792,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "microsoft__vscode",
+    "fullName": "microsoft/vscode",
+    "htmlUrl": "https://github.com/microsoft/vscode",
+    "subject": "軟件開發 / 全端",
+    "useCase": "移動端與跨平台開發",
+    "company": "Microsoft",
+    "language": "TypeScript",
+    "changeType": "added",
+    "summary": "新收錄開源項目（軟件開發 / 全端 · Microsoft · ★ 194,635）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "microsoft/vscode"
+      }
+    ],
+    "stars": 194635,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "ultraworkers__claw-code",
+    "fullName": "ultraworkers/claw-code",
+    "htmlUrl": "https://github.com/ultraworkers/claw-code",
+    "subject": "軟件開發 / 全端",
+    "useCase": "開發者 CLI 與編輯器",
+    "company": "ultraworkers",
+    "language": "Rust",
+    "changeType": "added",
+    "summary": "新收錄開源項目（軟件開發 / 全端 · ultraworkers · ★ 194,108）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "ultraworkers/claw-code"
+      }
+    ],
+    "stars": 194108,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "ohmyzsh__ohmyzsh",
+    "fullName": "ohmyzsh/ohmyzsh",
+    "htmlUrl": "https://github.com/ohmyzsh/ohmyzsh",
+    "subject": "軟件開發 / 全端",
+    "useCase": "開發者 CLI 與編輯器",
+    "company": "ohmyzsh",
+    "language": "Shell",
+    "changeType": "added",
+    "summary": "新收錄開源項目（軟件開發 / 全端 · ohmyzsh · ★ 191,589）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "ohmyzsh/ohmyzsh"
+      }
+    ],
+    "stars": 191589,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "ollama__ollama",
+    "fullName": "ollama/ollama",
+    "htmlUrl": "https://github.com/ollama/ollama",
+    "subject": "AI / LLM / ML",
+    "useCase": "LLM 模型與推論",
+    "company": "Ollama",
+    "language": "Go",
+    "changeType": "added",
+    "summary": "新收錄開源項目（AI / LLM / ML · Ollama · ★ 191,321）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "ollama/ollama"
+      }
+    ],
+    "stars": 191321,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "significant-gravitas__autogpt",
+    "fullName": "Significant-Gravitas/AutoGPT",
+    "htmlUrl": "https://github.com/Significant-Gravitas/AutoGPT",
+    "subject": "AI / LLM / ML",
+    "useCase": "AI Agent 與工作流",
+    "company": "Significant-Gravitas",
+    "language": "Python",
+    "changeType": "added",
+    "summary": "新收錄開源項目（AI / LLM / ML · Significant-Gravitas · ★ 188,715）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "Significant-Gravitas/AutoGPT"
+      }
+    ],
+    "stars": 188715,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "jackfrued__python-100-days",
+    "fullName": "jackfrued/Python-100-Days",
+    "htmlUrl": "https://github.com/jackfrued/Python-100-Days",
+    "subject": "科學研究 / 數據分析",
+    "useCase": "數據工程與視覺化 BI",
+    "company": "獨立開發者 / 社群",
+    "language": "Jupyter Notebook",
+    "changeType": "added",
+    "summary": "新收錄開源項目（科學研究 / 數據分析 · 獨立開發者 / 社群 · ★ 188,226）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "jackfrued/Python-100-Days"
+      }
+    ],
+    "stars": 188226,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "cyc2018__cs-notes",
+    "fullName": "CyC2018/CS-Notes",
+    "htmlUrl": "https://github.com/CyC2018/CS-Notes",
+    "subject": "教育 / 精選資源",
+    "useCase": "技術教程、面試與 Awesome 清單",
+    "company": "獨立開發者 / 社群",
+    "language": "JavaScript",
+    "changeType": "added",
+    "summary": "新收錄開源項目（教育 / 精選資源 · 獨立開發者 / 社群 · ★ 186,746）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "CyC2018/CS-Notes"
+      }
+    ],
+    "stars": 186746,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "getify__you-dont-know-js",
+    "fullName": "getify/You-Dont-Know-JS",
+    "htmlUrl": "https://github.com/getify/You-Dont-Know-JS",
+    "subject": "教育 / 精選資源",
+    "useCase": "技術教程、面試與 Awesome 清單",
+    "company": "獨立開發者 / 社群",
+    "language": "Unknown",
+    "changeType": "added",
+    "summary": "新收錄開源項目（教育 / 精選資源 · 獨立開發者 / 社群 · ★ 184,844）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "getify/You-Dont-Know-JS"
+      }
+    ],
+    "stars": 184844,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "flutter__flutter",
+    "fullName": "flutter/flutter",
+    "htmlUrl": "https://github.com/flutter/flutter",
+    "subject": "軟件開發 / 全端",
+    "useCase": "移動端與跨平台開發",
+    "company": "Google",
+    "language": "Dart",
+    "changeType": "added",
+    "summary": "新收錄開源項目（軟件開發 / 全端 · Google · ★ 181,764）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "flutter/flutter"
+      }
+    ],
+    "stars": 181764,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "f__prompts.chat",
+    "fullName": "f/prompts.chat",
+    "htmlUrl": "https://github.com/f/prompts.chat",
+    "subject": "AI / LLM / ML",
+    "useCase": "LLM 模型與推論",
+    "company": "獨立開發者 / 社群",
+    "language": "MDX",
+    "changeType": "added",
+    "summary": "新收錄開源項目（AI / LLM / ML · 獨立開發者 / 社群 · ★ 181,286）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "f/prompts.chat"
+      }
+    ],
+    "stars": 181286,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "msitarzewski__agency-agents",
+    "fullName": "msitarzewski/agency-agents",
+    "htmlUrl": "https://github.com/msitarzewski/agency-agents",
+    "subject": "雲端 / DevOps / 基礎設施",
+    "useCase": "CI/CD 與自動化運維",
+    "company": "獨立開發者 / 社群",
+    "language": "Shell",
+    "changeType": "added",
+    "summary": "新收錄開源項目（雲端 / DevOps / 基礎設施 · 獨立開發者 / 社群 · ★ 177,908）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "msitarzewski/agency-agents"
+      }
+    ],
+    "stars": 177908,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "github__gitignore",
+    "fullName": "github/gitignore",
+    "htmlUrl": "https://github.com/github/gitignore",
+    "subject": "軟件開發 / 全端",
+    "useCase": "開發者 CLI 與編輯器",
+    "company": "GitHub / Microsoft",
+    "language": "Unknown",
+    "changeType": "added",
+    "summary": "新收錄開源項目（軟件開發 / 全端 · GitHub / Microsoft · ★ 176,674）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "github/gitignore"
+      }
+    ],
+    "stars": 176674,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "twbs__bootstrap",
+    "fullName": "twbs/bootstrap",
+    "htmlUrl": "https://github.com/twbs/bootstrap",
+    "subject": "軟件開發 / 全端",
+    "useCase": "前端框架與 UI 元件",
+    "company": "twbs",
+    "language": "JavaScript",
+    "changeType": "added",
+    "summary": "新收錄開源項目（軟件開發 / 全端 · twbs · ★ 175,661）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "twbs/bootstrap"
+      }
+    ],
+    "stars": 175661,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "nextlevelbuilder__ui-ux-pro-max-skill",
+    "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "htmlUrl": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "subject": "軟件開發 / 全端",
+    "useCase": "前端框架與 UI 元件",
+    "company": "nextlevelbuilder",
+    "language": "Python",
+    "changeType": "added",
+    "summary": "新收錄開源項目（軟件開發 / 全端 · nextlevelbuilder · ★ 170,460）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "nextlevelbuilder/ui-ux-pro-max-skill"
+      }
+    ],
+    "stars": 170460,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "huggingface__transformers",
+    "fullName": "huggingface/transformers",
+    "htmlUrl": "https://github.com/huggingface/transformers",
+    "subject": "AI / LLM / ML",
+    "useCase": "多模態與生成式 AI",
+    "company": "Hugging Face",
+    "language": "Python",
+    "changeType": "added",
+    "summary": "新收錄開源項目（AI / LLM / ML · Hugging Face · ★ 170,258）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "huggingface/transformers"
+      }
+    ],
+    "stars": 170258,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "clash-verge-rev__clash-verge-rev",
+    "fullName": "clash-verge-rev/clash-verge-rev",
+    "htmlUrl": "https://github.com/clash-verge-rev/clash-verge-rev",
+    "subject": "網絡安全 / 系統底層",
+    "useCase": "作業系統與核心",
+    "company": "clash-verge-rev",
+    "language": "Rust",
+    "changeType": "added",
+    "summary": "新收錄開源項目（網絡安全 / 系統底層 · clash-verge-rev · ★ 167,395）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "clash-verge-rev/clash-verge-rev"
+      }
+    ],
+    "stars": 167395,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "automatic1111__stable-diffusion-webui",
+    "fullName": "AUTOMATIC1111/stable-diffusion-webui",
+    "htmlUrl": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+    "subject": "AI / LLM / ML",
+    "useCase": "多模態與生成式 AI",
+    "company": "獨立開發者 / 社群",
+    "language": "Python",
+    "changeType": "added",
+    "summary": "新收錄開源項目（AI / LLM / ML · 獨立開發者 / 社群 · ★ 165,500）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "AUTOMATIC1111/stable-diffusion-webui"
+      }
+    ],
+    "stars": 165500,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "graphify-labs__graphify",
+    "fullName": "Graphify-Labs/graphify",
+    "htmlUrl": "https://github.com/Graphify-Labs/graphify",
+    "subject": "AI / LLM / ML",
+    "useCase": "AI Agent 與工作流",
+    "company": "Graphify-Labs",
+    "language": "Python",
+    "changeType": "added",
+    "summary": "新收錄開源項目（AI / LLM / ML · Graphify-Labs · ★ 164,731）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "Graphify-Labs/graphify"
+      }
+    ],
+    "stars": 164731,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "farion1231__cc-switch",
+    "fullName": "farion1231/cc-switch",
+    "htmlUrl": "https://github.com/farion1231/cc-switch",
+    "subject": "AI / LLM / ML",
+    "useCase": "AI Agent 與工作流",
+    "company": "獨立開發者 / 社群",
+    "language": "Rust",
+    "changeType": "added",
+    "summary": "新收錄開源項目（AI / LLM / ML · 獨立開發者 / 社群 · ★ 163,874）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "farion1231/cc-switch"
+      }
+    ],
+    "stars": 163874,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "langgenius__dify",
+    "fullName": "langgenius/dify",
+    "htmlUrl": "https://github.com/langgenius/dify",
+    "subject": "AI / LLM / ML",
+    "useCase": "AI Agent 與工作流",
+    "company": "Dify",
+    "language": "Python",
+    "changeType": "added",
+    "summary": "新收錄開源項目（AI / LLM / ML · Dify · ★ 163,686）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "langgenius/dify"
+      }
+    ],
+    "stars": 163686,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "open-webui__open-webui",
+    "fullName": "open-webui/open-webui",
+    "htmlUrl": "https://github.com/open-webui/open-webui",
+    "subject": "AI / LLM / ML",
+    "useCase": "RAG 與知識檢索",
+    "company": "Open WebUI",
+    "language": "Svelte",
+    "changeType": "added",
+    "summary": "新收錄開源項目（AI / LLM / ML · Open WebUI · ★ 162,004）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "open-webui/open-webui"
+      }
+    ],
+    "stars": 162004,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "anthropics__claude-code",
+    "fullName": "anthropics/claude-code",
+    "htmlUrl": "https://github.com/anthropics/claude-code",
+    "subject": "AI / LLM / ML",
+    "useCase": "AI Agent 與工作流",
+    "company": "Anthropic",
+    "language": "TypeScript",
+    "changeType": "added",
+    "summary": "新收錄開源項目（AI / LLM / ML · Anthropic · ★ 160,368）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "anthropics/claude-code"
+      }
+    ],
+    "stars": 160368,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "snailclimb__javaguide",
+    "fullName": "Snailclimb/JavaGuide",
+    "htmlUrl": "https://github.com/Snailclimb/JavaGuide",
+    "subject": "AI / LLM / ML",
+    "useCase": "LLM 模型與推論",
+    "company": "獨立開發者 / 社群",
+    "language": "JavaScript",
+    "changeType": "added",
+    "summary": "新收錄開源項目（AI / LLM / ML · 獨立開發者 / 社群 · ★ 159,991）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "Snailclimb/JavaGuide"
+      }
+    ],
+    "stars": 159991,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "github__spec-kit",
+    "fullName": "github/spec-kit",
+    "htmlUrl": "https://github.com/github/spec-kit",
+    "subject": "AI / LLM / ML",
+    "useCase": "AI Agent 與工作流",
+    "company": "GitHub / Microsoft",
+    "language": "Python",
+    "changeType": "added",
+    "summary": "新收錄開源項目（AI / LLM / ML · GitHub / Microsoft · ★ 156,851）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "github/spec-kit"
+      }
+    ],
+    "stars": 156851,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "langchain-ai__langchain",
+    "fullName": "langchain-ai/langchain",
+    "htmlUrl": "https://github.com/langchain-ai/langchain",
+    "subject": "AI / LLM / ML",
+    "useCase": "AI Agent 與工作流",
+    "company": "LangChain",
+    "language": "Python",
+    "changeType": "added",
+    "summary": "新收錄開源項目（AI / LLM / ML · LangChain · ★ 151,166）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "langchain-ai/langchain"
+      }
+    ],
+    "stars": 151166,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "harry0703__moneyprinterturbo",
+    "fullName": "harry0703/MoneyPrinterTurbo",
+    "htmlUrl": "https://github.com/harry0703/MoneyPrinterTurbo",
+    "subject": "AI / LLM / ML",
+    "useCase": "多模態與生成式 AI",
+    "company": "獨立開發者 / 社群",
+    "language": "Python",
+    "changeType": "added",
+    "summary": "新收錄開源項目（AI / LLM / ML · 獨立開發者 / 社群 · ★ 150,742）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "harry0703/MoneyPrinterTurbo"
+      }
+    ],
+    "stars": 150742,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "shubhamsaboo__awesome-llm-apps",
+    "fullName": "Shubhamsaboo/awesome-llm-apps",
+    "htmlUrl": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+    "subject": "教育 / 精選資源",
+    "useCase": "技術教程、面試與 Awesome 清單",
+    "company": "獨立開發者 / 社群",
+    "language": "Python",
+    "changeType": "added",
+    "summary": "新收錄開源項目（教育 / 精選資源 · 獨立開發者 / 社群 · ★ 149,303）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "Shubhamsaboo/awesome-llm-apps"
+      }
+    ],
+    "stars": 149303,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "voltagent__awesome-design-md",
+    "fullName": "VoltAgent/awesome-design-md",
+    "htmlUrl": "https://github.com/VoltAgent/awesome-design-md",
+    "subject": "教育 / 精選資源",
+    "useCase": "技術教程、面試與 Awesome 清單",
+    "company": "VoltAgent",
+    "language": "Unknown",
+    "changeType": "added",
+    "summary": "新收錄開源項目（教育 / 精選資源 · VoltAgent · ★ 145,920）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "VoltAgent/awesome-design-md"
+      }
+    ],
+    "stars": 145920,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "garrytan__gstack",
+    "fullName": "garrytan/gstack",
+    "htmlUrl": "https://github.com/garrytan/gstack",
+    "subject": "AI / LLM / ML",
+    "useCase": "AI Agent 與工作流",
+    "company": "獨立開發者 / 社群",
+    "language": "TypeScript",
+    "changeType": "added",
+    "summary": "新收錄開源項目（AI / LLM / ML · 獨立開發者 / 社群 · ★ 145,701）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "garrytan/gstack"
+      }
+    ],
+    "stars": 145701,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "vercel__next.js",
+    "fullName": "vercel/next.js",
+    "htmlUrl": "https://github.com/vercel/next.js",
+    "subject": "軟件開發 / 全端",
+    "useCase": "前端框架與 UI 元件",
+    "company": "Vercel",
+    "language": "JavaScript",
+    "changeType": "added",
+    "summary": "新收錄開源項目（軟件開發 / 全端 · Vercel · ★ 144,025）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "vercel/next.js"
+      }
+    ],
+    "stars": 144025,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "microsoft__powertoys",
+    "fullName": "microsoft/PowerToys",
+    "htmlUrl": "https://github.com/microsoft/PowerToys",
+    "subject": "軟件開發 / 全端",
+    "useCase": "移動端與跨平台開發",
+    "company": "Microsoft",
+    "language": "C",
+    "changeType": "added",
+    "summary": "新收錄開源項目（軟件開發 / 全端 · Microsoft · ★ 142,918）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "microsoft/PowerToys"
+      }
+    ],
+    "stars": 142918,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "openai__codex",
+    "fullName": "openai/codex",
+    "htmlUrl": "https://github.com/openai/codex",
+    "subject": "AI / LLM / ML",
+    "useCase": "AI Agent 與工作流",
+    "company": "OpenAI",
+    "language": "Rust",
+    "changeType": "added",
+    "summary": "新收錄開源項目（AI / LLM / ML · OpenAI · ★ 139,959）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "openai/codex"
+      }
+    ],
+    "stars": 139959,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "rustdesk__rustdesk",
+    "fullName": "rustdesk/rustdesk",
+    "htmlUrl": "https://github.com/rustdesk/rustdesk",
+    "subject": "軟件開發 / 全端",
+    "useCase": "移動端與跨平台開發",
+    "company": "獨立開發者 / 社群",
+    "language": "Rust",
+    "changeType": "added",
+    "summary": "新收錄開源項目（軟件開發 / 全端 · 獨立開發者 / 社群 · ★ 137,456）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "rustdesk/rustdesk"
+      }
+    ],
+    "stars": 137456,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "leonxlnx__taste-skill",
+    "fullName": "Leonxlnx/taste-skill",
+    "htmlUrl": "https://github.com/Leonxlnx/taste-skill",
+    "subject": "AI / LLM / ML",
+    "useCase": "AI Agent 與工作流",
+    "company": "獨立開發者 / 社群",
+    "language": "JavaScript",
+    "changeType": "added",
+    "summary": "新收錄開源項目（AI / LLM / ML · 獨立開發者 / 社群 · ★ 133,332）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "Leonxlnx/taste-skill"
+      }
+    ],
+    "stars": 133332,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "shadcn-ui__ui",
+    "fullName": "shadcn-ui/ui",
+    "htmlUrl": "https://github.com/shadcn-ui/ui",
+    "subject": "軟件開發 / 全端",
+    "useCase": "前端框架與 UI 元件",
+    "company": "shadcn",
+    "language": "TypeScript",
+    "changeType": "added",
+    "summary": "新收錄開源項目（軟件開發 / 全端 · shadcn · ★ 131,545）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "shadcn-ui/ui"
+      }
+    ],
+    "stars": 131545,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "hack-with-github__awesome-hacking",
+    "fullName": "Hack-with-Github/Awesome-Hacking",
+    "htmlUrl": "https://github.com/Hack-with-Github/Awesome-Hacking",
+    "subject": "教育 / 精選資源",
+    "useCase": "技術教程、面試與 Awesome 清單",
+    "company": "Hack-with-Github",
+    "language": "Unknown",
+    "changeType": "added",
+    "summary": "新收錄開源項目（教育 / 精選資源 · Hack-with-Github · ★ 129,095）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "Hack-with-Github/Awesome-Hacking"
+      }
+    ],
+    "stars": 129095,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "juliusbrussee__caveman",
+    "fullName": "JuliusBrussee/caveman",
+    "htmlUrl": "https://github.com/JuliusBrussee/caveman",
+    "subject": "AI / LLM / ML",
+    "useCase": "LLM 模型與推論",
+    "company": "獨立開發者 / 社群",
+    "language": "Go",
+    "changeType": "added",
+    "summary": "新收錄開源項目（AI / LLM / ML · 獨立開發者 / 社群 · ★ 128,637）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "JuliusBrussee/caveman"
+      }
+    ],
+    "stars": 128637,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "kubernetes__kubernetes",
+    "fullName": "kubernetes/kubernetes",
+    "htmlUrl": "https://github.com/kubernetes/kubernetes",
+    "subject": "雲端 / DevOps / 基礎設施",
+    "useCase": "容器與雲原生調度",
+    "company": "Google / CNCF",
+    "language": "Go",
+    "changeType": "added",
+    "summary": "新收錄開源項目（雲端 / DevOps / 基礎設施 · Google / CNCF · ★ 127,829）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "kubernetes/kubernetes"
+      }
+    ],
+    "stars": 127829,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "tauricresearch__tradingagents",
+    "fullName": "TauricResearch/TradingAgents",
+    "htmlUrl": "https://github.com/TauricResearch/TradingAgents",
+    "subject": "AI / LLM / ML",
+    "useCase": "AI Agent 與工作流",
+    "company": "TauricResearch",
+    "language": "TypeScript",
+    "changeType": "added",
+    "summary": "新收錄開源項目（AI / LLM / ML · TauricResearch · ★ 127,291）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "TauricResearch/TradingAgents"
+      }
+    ],
+    "stars": 127291,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "react__react-native",
+    "fullName": "react/react-native",
+    "htmlUrl": "https://github.com/react/react-native",
+    "subject": "軟件開發 / 全端",
+    "useCase": "前端框架與 UI 元件",
+    "company": "react",
+    "language": "C++",
+    "changeType": "added",
+    "summary": "新收錄開源項目（軟件開發 / 全端 · react · ★ 127,231）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "react/react-native"
+      }
+    ],
+    "stars": 127231,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "microsoft__generative-ai-for-beginners",
+    "fullName": "microsoft/generative-ai-for-beginners",
+    "htmlUrl": "https://github.com/microsoft/generative-ai-for-beginners",
+    "subject": "AI / LLM / ML",
+    "useCase": "LLM 模型與推論",
+    "company": "Microsoft",
+    "language": "Jupyter Notebook",
+    "changeType": "added",
+    "summary": "新收錄開源項目（AI / LLM / ML · Microsoft · ★ 125,944）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "microsoft/generative-ai-for-beginners"
+      }
+    ],
+    "stars": 125944,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "browser-use__browser-use",
+    "fullName": "browser-use/browser-use",
+    "htmlUrl": "https://github.com/browser-use/browser-use",
+    "subject": "AI / LLM / ML",
+    "useCase": "AI Agent 與工作流",
+    "company": "browser-use",
+    "language": "Python",
+    "changeType": "added",
+    "summary": "新收錄開源項目（AI / LLM / ML · browser-use · ★ 124,301）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "browser-use/browser-use"
+      }
+    ],
+    "stars": 124301,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "paperclipai__paperclip",
+    "fullName": "paperclipai/paperclip",
+    "htmlUrl": "https://github.com/paperclipai/paperclip",
+    "subject": "AI / LLM / ML",
+    "useCase": "AI Agent 與工作流",
+    "company": "paperclipai",
+    "language": "TypeScript",
+    "changeType": "added",
+    "summary": "新收錄開源項目（AI / LLM / ML · paperclipai · ★ 124,209）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "paperclipai/paperclip"
+      }
+    ],
+    "stars": 124209,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "sherlock-project__sherlock",
+    "fullName": "sherlock-project/sherlock",
+    "htmlUrl": "https://github.com/sherlock-project/sherlock",
+    "subject": "網絡安全 / 系統底層",
+    "useCase": "滲透測試與安全防禦",
+    "company": "sherlock-project",
+    "language": "Python",
+    "changeType": "added",
+    "summary": "新收錄開源項目（網絡安全 / 系統底層 · sherlock-project · ★ 124,178）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "sherlock-project/sherlock"
+      }
+    ],
+    "stars": 124178,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "thedotmack__claude-mem",
+    "fullName": "thedotmack/claude-mem",
+    "htmlUrl": "https://github.com/thedotmack/claude-mem",
+    "subject": "AI / LLM / ML",
+    "useCase": "AI Agent 與工作流",
+    "company": "獨立開發者 / 社群",
+    "language": "TypeScript",
+    "changeType": "added",
+    "summary": "新收錄開源項目（AI / LLM / ML · 獨立開發者 / 社群 · ★ 124,067）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "thedotmack/claude-mem"
+      }
+    ],
+    "stars": 124067,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "immich-app__immich",
+    "fullName": "immich-app/immich",
+    "htmlUrl": "https://github.com/immich-app/immich",
+    "subject": "設計 / 生產力 / 商業應用",
+    "useCase": "自動化與個人生產力",
+    "company": "immich-app",
+    "language": "TypeScript",
+    "changeType": "added",
+    "summary": "新收錄開源項目（設計 / 生產力 / 商業應用 · immich-app · ★ 123,933）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "immich-app/immich"
+      }
+    ],
+    "stars": 123933,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "panniantong__agent-reach",
+    "fullName": "Panniantong/Agent-Reach",
+    "htmlUrl": "https://github.com/Panniantong/Agent-Reach",
+    "subject": "AI / LLM / ML",
+    "useCase": "AI Agent 與工作流",
+    "company": "獨立開發者 / 社群",
+    "language": "Python",
+    "changeType": "added",
+    "summary": "新收錄開源項目（AI / LLM / ML · 獨立開發者 / 社群 · ★ 123,484）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "Panniantong/Agent-Reach"
+      }
+    ],
+    "stars": 123484,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "godotengine__godot",
+    "fullName": "godotengine/godot",
+    "htmlUrl": "https://github.com/godotengine/godot",
+    "subject": "遊戲 / 圖形與多媒體",
+    "useCase": "遊戲引擎與 3D 渲染",
+    "company": "Godot Foundation",
+    "language": "C++",
+    "changeType": "added",
+    "summary": "新收錄開源項目（遊戲 / 圖形與多媒體 · Godot Foundation · ★ 122,757）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "godotengine/godot"
+      }
+    ],
+    "stars": 122757,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "rust-lang__rust",
+    "fullName": "rust-lang/rust",
+    "htmlUrl": "https://github.com/rust-lang/rust",
+    "subject": "網絡安全 / 系統底層",
+    "useCase": "程式語言與編譯器",
+    "company": "Rust Foundation",
+    "language": "Rust",
+    "changeType": "added",
+    "summary": "新收錄開源項目（網絡安全 / 系統底層 · Rust Foundation · ★ 122,041）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "rust-lang/rust"
+      }
+    ],
+    "stars": 122041,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "jaywcjlove__awesome-mac",
+    "fullName": "jaywcjlove/awesome-mac",
+    "htmlUrl": "https://github.com/jaywcjlove/awesome-mac",
+    "subject": "教育 / 精選資源",
+    "useCase": "技術教程、面試與 Awesome 清單",
+    "company": "獨立開發者 / 社群",
+    "language": "Swift",
+    "changeType": "added",
+    "summary": "新收錄開源項目（教育 / 精選資源 · 獨立開發者 / 社群 · ★ 121,685）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "jaywcjlove/awesome-mac"
+      }
+    ],
+    "stars": 121685,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "justjavac__free-programming-books-zh_cn",
+    "fullName": "justjavac/free-programming-books-zh_CN",
+    "htmlUrl": "https://github.com/justjavac/free-programming-books-zh_CN",
+    "subject": "軟件開發 / 全端",
+    "useCase": "前端框架與 UI 元件",
+    "company": "獨立開發者 / 社群",
+    "language": "Unknown",
+    "changeType": "added",
+    "summary": "新收錄開源項目（軟件開發 / 全端 · 獨立開發者 / 社群 · ★ 119,859）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "justjavac/free-programming-books-zh_CN"
+      }
+    ],
+    "stars": 119859,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "supabase__supabase",
+    "fullName": "supabase/supabase",
+    "htmlUrl": "https://github.com/supabase/supabase",
+    "subject": "雲端 / DevOps / 基礎設施",
+    "useCase": "數據庫與存儲引擎",
+    "company": "Supabase",
+    "language": "TypeScript",
+    "changeType": "added",
+    "summary": "新收錄開源項目（雲端 / DevOps / 基礎設施 · Supabase · ★ 116,334）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "supabase/supabase"
+      }
+    ],
+    "stars": 116334,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "openai__whisper",
+    "fullName": "openai/whisper",
+    "htmlUrl": "https://github.com/openai/whisper",
+    "subject": "AI / LLM / ML",
+    "useCase": "多模態與生成式 AI",
+    "company": "OpenAI",
+    "language": "Python",
+    "changeType": "added",
+    "summary": "新收錄開源項目（AI / LLM / ML · OpenAI · ★ 115,509）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "openai/whisper"
+      }
+    ],
+    "stars": 115509,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "d3__d3",
+    "fullName": "d3/d3",
+    "htmlUrl": "https://github.com/d3/d3",
+    "subject": "科學研究 / 數據分析",
+    "useCase": "數據工程與視覺化 BI",
+    "company": "d3",
+    "language": "Shell",
+    "changeType": "added",
+    "summary": "新收錄開源項目（科學研究 / 數據分析 · d3 · ★ 114,255）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "d3/d3"
+      }
+    ],
+    "stars": 114255,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "tt-a1i__archify",
+    "fullName": "tt-a1i/archify",
+    "htmlUrl": "https://github.com/tt-a1i/archify",
+    "subject": "AI / LLM / ML",
+    "useCase": "AI Agent 與工作流",
+    "company": "獨立開發者 / 社群",
+    "language": "JavaScript",
+    "changeType": "added",
+    "summary": "新收錄開源項目（AI / LLM / ML · 獨立開發者 / 社群 · ★ 113,951）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "tt-a1i/archify"
+      }
+    ],
+    "stars": 113951,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "heygen-com__hyperframes",
+    "fullName": "heygen-com/hyperframes",
+    "htmlUrl": "https://github.com/heygen-com/hyperframes",
+    "subject": "AI / LLM / ML",
+    "useCase": "AI Agent 與工作流",
+    "company": "heygen-com",
+    "language": "TypeScript",
+    "changeType": "added",
+    "summary": "新收錄開源項目（AI / LLM / ML · heygen-com · ★ 113,495）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "heygen-com/hyperframes"
+      }
+    ],
+    "stars": 113495,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "nexu-io__open-design",
+    "fullName": "nexu-io/open-design",
+    "htmlUrl": "https://github.com/nexu-io/open-design",
+    "subject": "AI / LLM / ML",
+    "useCase": "LLM 模型與推論",
+    "company": "nexu-io",
+    "language": "TypeScript",
+    "changeType": "added",
+    "summary": "新收錄開源項目（AI / LLM / ML · nexu-io · ★ 113,458）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "nexu-io/open-design"
+      }
+    ],
+    "stars": 113458,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "papers-we-love__papers-we-love",
+    "fullName": "papers-we-love/papers-we-love",
+    "htmlUrl": "https://github.com/papers-we-love/papers-we-love",
+    "subject": "教育 / 精選資源",
+    "useCase": "技術教程、面試與 Awesome 清單",
+    "company": "papers-we-love",
+    "language": "Python",
+    "changeType": "added",
+    "summary": "新收錄開源項目（教育 / 精選資源 · papers-we-love · ★ 112,700）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "papers-we-love/papers-we-love"
+      }
+    ],
+    "stars": 112700,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "microsoft__typescript",
+    "fullName": "microsoft/TypeScript",
+    "htmlUrl": "https://github.com/microsoft/TypeScript",
+    "subject": "網絡安全 / 系統底層",
+    "useCase": "程式語言與編譯器",
+    "company": "Microsoft",
+    "language": "Go",
+    "changeType": "added",
+    "summary": "新收錄開源項目（網絡安全 / 系統底層 · Microsoft · ★ 112,173）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "microsoft/TypeScript"
+      }
+    ],
+    "stars": 112173,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "pingdotgg__t3code",
+    "fullName": "pingdotgg/t3code",
+    "htmlUrl": "https://github.com/pingdotgg/t3code",
+    "subject": "AI / LLM / ML",
+    "useCase": "AI Agent 與工作流",
+    "company": "pingdotgg",
+    "language": "TypeScript",
+    "changeType": "added",
+    "summary": "新收錄開源項目（AI / LLM / ML · pingdotgg · ★ 111,254）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "pingdotgg/t3code"
+      }
+    ],
+    "stars": 111254,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "d4vinci__scrapling",
+    "fullName": "D4Vinci/Scrapling",
+    "htmlUrl": "https://github.com/D4Vinci/Scrapling",
+    "subject": "軟件開發 / 全端",
+    "useCase": "開發者 CLI 與編輯器",
+    "company": "獨立開發者 / 社群",
+    "language": "Python",
+    "changeType": "added",
+    "summary": "新收錄開源項目（軟件開發 / 全端 · 獨立開發者 / 社群 · ★ 110,501）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "D4Vinci/Scrapling"
+      }
+    ],
+    "stars": 110501,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "rasbt__llms-from-scratch",
+    "fullName": "rasbt/LLMs-from-scratch",
+    "htmlUrl": "https://github.com/rasbt/LLMs-from-scratch",
+    "subject": "AI / LLM / ML",
+    "useCase": "LLM 模型與推論",
+    "company": "獨立開發者 / 社群",
+    "language": "Jupyter Notebook",
+    "changeType": "added",
+    "summary": "新收錄開源項目（AI / LLM / ML · 獨立開發者 / 社群 · ★ 110,487）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "rasbt/LLMs-from-scratch"
+      }
+    ],
+    "stars": 110487,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "ruvnet__ruview",
+    "fullName": "ruvnet/RuView",
+    "htmlUrl": "https://github.com/ruvnet/RuView",
+    "subject": "網絡安全 / 系統底層",
+    "useCase": "硬體、物聯網與嵌入式",
+    "company": "獨立開發者 / 社群",
+    "language": "Rust",
+    "changeType": "added",
+    "summary": "新收錄開源項目（網絡安全 / 系統底層 · 獨立開發者 / 社群 · ★ 110,395）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "ruvnet/RuView"
+      }
+    ],
+    "stars": 110395,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "google-gemini__gemini-cli",
+    "fullName": "google-gemini/gemini-cli",
+    "htmlUrl": "https://github.com/google-gemini/gemini-cli",
+    "subject": "AI / LLM / ML",
+    "useCase": "AI Agent 與工作流",
+    "company": "google-gemini",
+    "language": "TypeScript",
+    "changeType": "added",
+    "summary": "新收錄開源項目（AI / LLM / ML · google-gemini · ★ 110,240）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "google-gemini/gemini-cli"
+      }
+    ],
+    "stars": 110240,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "pytorch__pytorch",
+    "fullName": "pytorch/pytorch",
+    "htmlUrl": "https://github.com/pytorch/pytorch",
+    "subject": "AI / LLM / ML",
+    "useCase": "深度學習與訓練框架",
+    "company": "Meta / Linux Foundation",
+    "language": "Python",
+    "changeType": "added",
+    "summary": "新收錄開源項目（AI / LLM / ML · Meta / Linux Foundation · ★ 106,342）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "pytorch/pytorch"
+      }
+    ],
+    "stars": 106342,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "localsend__localsend",
+    "fullName": "localsend/localsend",
+    "htmlUrl": "https://github.com/localsend/localsend",
+    "subject": "軟件開發 / 全端",
+    "useCase": "移動端與跨平台開發",
+    "company": "localsend",
+    "language": "Dart",
+    "changeType": "added",
+    "summary": "新收錄開源項目（軟件開發 / 全端 · localsend · ★ 106,129）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "localsend/localsend"
+      }
+    ],
+    "stars": 106129,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "microsoft__terminal",
+    "fullName": "microsoft/terminal",
+    "htmlUrl": "https://github.com/microsoft/terminal",
+    "subject": "網絡安全 / 系統底層",
+    "useCase": "作業系統與核心",
+    "company": "Microsoft",
+    "language": "C++",
+    "changeType": "added",
+    "summary": "新收錄開源項目（網絡安全 / 系統底層 · Microsoft · ★ 105,772）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "microsoft/terminal"
+      }
+    ],
+    "stars": 105772,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "deepseek-ai__deepseek-v3",
+    "fullName": "deepseek-ai/DeepSeek-V3",
+    "htmlUrl": "https://github.com/deepseek-ai/DeepSeek-V3",
+    "subject": "AI / LLM / ML",
+    "useCase": "LLM 模型與推論",
+    "company": "DeepSeek",
+    "language": "Python",
+    "changeType": "added",
+    "summary": "新收錄開源項目（AI / LLM / ML · DeepSeek · ★ 105,056）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "deepseek-ai/DeepSeek-V3"
+      }
+    ],
+    "stars": 105056,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "microsoft__playwright",
+    "fullName": "microsoft/playwright",
+    "htmlUrl": "https://github.com/microsoft/playwright",
+    "subject": "軟件開發 / 全端",
+    "useCase": "移動端與跨平台開發",
+    "company": "Microsoft",
+    "language": "TypeScript",
+    "changeType": "added",
+    "summary": "新收錄開源項目（軟件開發 / 全端 · Microsoft · ★ 103,372）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "microsoft/playwright"
+      }
+    ],
+    "stars": 103372,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "react__create-react-app",
+    "fullName": "react/create-react-app",
+    "htmlUrl": "https://github.com/react/create-react-app",
+    "subject": "軟件開發 / 全端",
+    "useCase": "前端框架與 UI 元件",
+    "company": "react",
+    "language": "JavaScript",
+    "changeType": "added",
+    "summary": "新收錄開源項目（軟件開發 / 全端 · react · ★ 103,178）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "react/create-react-app"
+      }
+    ],
+    "stars": 103178,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "ebony-vinyl__dsh-our-free-model",
+    "fullName": "Ebony-Vinyl/dsh-our-free-model",
+    "htmlUrl": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+    "subject": "AI / LLM / ML",
+    "useCase": "LLM 模型與推論",
+    "company": "獨立開發者 / 社群",
+    "language": "JavaScript",
+    "changeType": "added",
+    "summary": "新收錄開源項目（AI / LLM / ML · 獨立開發者 / 社群 · ★ 101,634）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "Ebony-Vinyl/dsh-our-free-model"
+      }
+    ],
+    "stars": 101634,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "angular__angular",
+    "fullName": "angular/angular",
+    "htmlUrl": "https://github.com/angular/angular",
+    "subject": "軟件開發 / 全端",
+    "useCase": "前端框架與 UI 元件",
+    "company": "Google",
+    "language": "TypeScript",
+    "changeType": "added",
+    "summary": "新收錄開源項目（軟件開發 / 全端 · Google · ★ 101,573）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "angular/angular"
+      }
+    ],
+    "stars": 101573,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "ant-design__ant-design",
+    "fullName": "ant-design/ant-design",
+    "htmlUrl": "https://github.com/ant-design/ant-design",
+    "subject": "軟件開發 / 全端",
+    "useCase": "前端框架與 UI 元件",
+    "company": "Ant Group / Alibaba",
+    "language": "TypeScript",
+    "changeType": "added",
+    "summary": "新收錄開源項目（軟件開發 / 全端 · Ant Group / Alibaba · ★ 100,746）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "ant-design/ant-design"
+      }
+    ],
+    "stars": 100746,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "stirling-tools__stirling-pdf",
+    "fullName": "Stirling-Tools/Stirling-PDF",
+    "htmlUrl": "https://github.com/Stirling-Tools/Stirling-PDF",
+    "subject": "雲端 / DevOps / 基礎設施",
+    "useCase": "容器與雲原生調度",
+    "company": "Stirling-Tools",
+    "language": "TypeScript",
+    "changeType": "added",
+    "summary": "新收錄開源項目（雲端 / DevOps / 基礎設施 · Stirling-Tools · ★ 99,768）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "Stirling-Tools/Stirling-PDF"
+      }
+    ],
+    "stars": 99768,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "mui__material-ui",
+    "fullName": "mui/material-ui",
+    "htmlUrl": "https://github.com/mui/material-ui",
+    "subject": "軟件開發 / 全端",
+    "useCase": "前端框架與 UI 元件",
+    "company": "mui",
+    "language": "JavaScript",
+    "changeType": "added",
+    "summary": "新收錄開源項目（軟件開發 / 全端 · mui · ★ 99,570）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "mui/material-ui"
+      }
+    ],
+    "stars": 99570,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "punkpeye__awesome-mcp-servers",
+    "fullName": "punkpeye/awesome-mcp-servers",
+    "htmlUrl": "https://github.com/punkpeye/awesome-mcp-servers",
+    "subject": "教育 / 精選資源",
+    "useCase": "技術教程、面試與 Awesome 清單",
+    "company": "獨立開發者 / 社群",
+    "language": "Unknown",
+    "changeType": "added",
+    "summary": "新收錄開源項目（教育 / 精選資源 · 獨立開發者 / 社群 · ★ 99,568）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "punkpeye/awesome-mcp-servers"
+      }
+    ],
+    "stars": 99568,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "vllm-project__vllm",
+    "fullName": "vllm-project/vllm",
+    "htmlUrl": "https://github.com/vllm-project/vllm",
+    "subject": "AI / LLM / ML",
+    "useCase": "LLM 模型與推論",
+    "company": "vLLM",
+    "language": "Python",
+    "changeType": "added",
+    "summary": "新收錄開源項目（AI / LLM / ML · vLLM · ★ 99,548）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "vllm-project/vllm"
+      }
+    ],
+    "stars": 99548,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "oven-sh__bun",
+    "fullName": "oven-sh/bun",
+    "htmlUrl": "https://github.com/oven-sh/bun",
+    "subject": "網絡安全 / 系統底層",
+    "useCase": "程式語言與編譯器",
+    "company": "Oven (Bun)",
+    "language": "Rust",
+    "changeType": "added",
+    "summary": "新收錄開源項目（網絡安全 / 系統底層 · Oven (Bun) · ★ 97,520）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "oven-sh/bun"
+      }
+    ],
+    "stars": 97520,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "microsoft__web-dev-for-beginners",
+    "fullName": "microsoft/Web-Dev-For-Beginners",
+    "htmlUrl": "https://github.com/microsoft/Web-Dev-For-Beginners",
+    "subject": "軟件開發 / 全端",
+    "useCase": "前端框架與 UI 元件",
+    "company": "Microsoft",
+    "language": "JavaScript",
+    "changeType": "added",
+    "summary": "新收錄開源項目（軟件開發 / 全端 · Microsoft · ★ 97,356）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "microsoft/Web-Dev-For-Beginners"
+      }
+    ],
+    "stars": 97356,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "openhands__openhands",
+    "fullName": "OpenHands/OpenHands",
+    "htmlUrl": "https://github.com/OpenHands/OpenHands",
+    "subject": "AI / LLM / ML",
+    "useCase": "LLM 模型與推論",
+    "company": "OpenHands",
+    "language": "TypeScript",
+    "changeType": "added",
+    "summary": "新收錄開源項目（AI / LLM / ML · OpenHands · ★ 96,311）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "OpenHands/OpenHands"
+      }
+    ],
+    "stars": 96311,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "cheaper-inference__omniroute",
+    "fullName": "cheaper-inference/OmniRoute",
+    "htmlUrl": "https://github.com/cheaper-inference/OmniRoute",
+    "subject": "AI / LLM / ML",
+    "useCase": "AI Agent 與工作流",
+    "company": "cheaper-inference",
+    "language": "TypeScript",
+    "changeType": "added",
+    "summary": "新收錄開源項目（AI / LLM / ML · cheaper-inference · ★ 96,199）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "cheaper-inference/OmniRoute"
+      }
+    ],
+    "stars": 96199,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "koala73__worldmonitor",
+    "fullName": "koala73/worldmonitor",
+    "htmlUrl": "https://github.com/koala73/worldmonitor",
+    "subject": "AI / LLM / ML",
+    "useCase": "AI Agent 與工作流",
+    "company": "獨立開發者 / 社群",
+    "language": "TypeScript",
+    "changeType": "added",
+    "summary": "新收錄開源項目（AI / LLM / ML · 獨立開發者 / 社群 · ★ 96,160）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "koala73/worldmonitor"
+      }
+    ],
+    "stars": 96160,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "louislam__uptime-kuma",
+    "fullName": "louislam/uptime-kuma",
+    "htmlUrl": "https://github.com/louislam/uptime-kuma",
+    "subject": "雲端 / DevOps / 基礎設施",
+    "useCase": "容器與雲原生調度",
+    "company": "獨立開發者 / 社群",
+    "language": "JavaScript",
+    "changeType": "added",
+    "summary": "新收錄開源項目（雲端 / DevOps / 基礎設施 · 獨立開發者 / 社群 · ★ 95,906）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "louislam/uptime-kuma"
+      }
+    ],
+    "stars": 95906,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "infiniflow__ragflow",
+    "fullName": "infiniflow/ragflow",
+    "htmlUrl": "https://github.com/infiniflow/ragflow",
+    "subject": "AI / LLM / ML",
+    "useCase": "AI Agent 與工作流",
+    "company": "infiniflow",
+    "language": "Go",
+    "changeType": "added",
+    "summary": "新收錄開源項目（AI / LLM / ML · infiniflow · ★ 95,869）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "infiniflow/ragflow"
+      }
+    ],
+    "stars": 95869,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "paddlepaddle__paddleocr",
+    "fullName": "PaddlePaddle/PaddleOCR",
+    "htmlUrl": "https://github.com/PaddlePaddle/PaddleOCR",
+    "subject": "AI / LLM / ML",
+    "useCase": "RAG 與知識檢索",
+    "company": "Baidu",
+    "language": "Python",
+    "changeType": "added",
+    "summary": "新收錄開源項目（AI / LLM / ML · Baidu · ★ 94,952）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "PaddlePaddle/PaddleOCR"
+      }
+    ],
+    "stars": 94952,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "home-assistant__core",
+    "fullName": "home-assistant/core",
+    "htmlUrl": "https://github.com/home-assistant/core",
+    "subject": "網絡安全 / 系統底層",
+    "useCase": "硬體、物聯網與嵌入式",
+    "company": "home-assistant",
+    "language": "Python",
+    "changeType": "added",
+    "summary": "新收錄開源項目（網絡安全 / 系統底層 · home-assistant · ★ 93,226）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "home-assistant/core"
+      }
+    ],
+    "stars": 93226,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "modelcontextprotocol__servers",
+    "fullName": "modelcontextprotocol/servers",
+    "htmlUrl": "https://github.com/modelcontextprotocol/servers",
+    "subject": "AI / LLM / ML",
+    "useCase": "AI Agent 與工作流",
+    "company": "Anthropic / MCP",
+    "language": "TypeScript",
+    "changeType": "added",
+    "summary": "新收錄開源項目（AI / LLM / ML · Anthropic / MCP · ★ 93,158）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "modelcontextprotocol/servers"
+      }
+    ],
+    "stars": 93158,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "microsoft__ml-for-beginners",
+    "fullName": "microsoft/ML-For-Beginners",
+    "htmlUrl": "https://github.com/microsoft/ML-For-Beginners",
+    "subject": "教育 / 精選資源",
+    "useCase": "技術教程、面試與 Awesome 清單",
+    "company": "Microsoft",
+    "language": "Jupyter Notebook",
+    "changeType": "added",
+    "summary": "新收錄開源項目（教育 / 精選資源 · Microsoft · ★ 93,006）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "microsoft/ML-For-Beginners"
+      }
+    ],
+    "stars": 93006,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "mungell__awesome-for-beginners",
+    "fullName": "MunGell/awesome-for-beginners",
+    "htmlUrl": "https://github.com/MunGell/awesome-for-beginners",
+    "subject": "教育 / 精選資源",
+    "useCase": "技術教程、面試與 Awesome 清單",
+    "company": "獨立開發者 / 社群",
+    "language": "Unknown",
+    "changeType": "added",
+    "summary": "新收錄開源項目（教育 / 精選資源 · 獨立開發者 / 社群 · ★ 92,831）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "MunGell/awesome-for-beginners"
+      }
+    ],
+    "stars": 92831,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "opencv__opencv",
+    "fullName": "opencv/opencv",
+    "htmlUrl": "https://github.com/opencv/opencv",
+    "subject": "遊戲 / 圖形與多媒體",
+    "useCase": "音視頻與圖像處理",
+    "company": "opencv",
+    "language": "C++",
+    "changeType": "added",
+    "summary": "新收錄開源項目（遊戲 / 圖形與多媒體 · opencv · ★ 92,166）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "opencv/opencv"
+      }
+    ],
+    "stars": 92166,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "deepseek-ai__deepseek-r1",
+    "fullName": "deepseek-ai/DeepSeek-R1",
+    "htmlUrl": "https://github.com/deepseek-ai/DeepSeek-R1",
+    "subject": "AI / LLM / ML",
+    "useCase": "LLM 模型與推論",
+    "company": "DeepSeek",
+    "language": "Unknown",
+    "changeType": "added",
+    "summary": "新收錄開源項目（AI / LLM / ML · DeepSeek · ★ 92,115）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "deepseek-ai/DeepSeek-R1"
+      }
+    ],
+    "stars": 92115,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "storybookjs__storybook",
+    "fullName": "storybookjs/storybook",
+    "htmlUrl": "https://github.com/storybookjs/storybook",
+    "subject": "軟件開發 / 全端",
+    "useCase": "前端框架與 UI 元件",
+    "company": "storybookjs",
+    "language": "TypeScript",
+    "changeType": "added",
+    "summary": "新收錄開源項目（軟件開發 / 全端 · storybookjs · ★ 92,091）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "storybookjs/storybook"
+      }
+    ],
+    "stars": 92091,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "rtk-ai__rtk",
+    "fullName": "rtk-ai/rtk",
+    "htmlUrl": "https://github.com/rtk-ai/rtk",
+    "subject": "AI / LLM / ML",
+    "useCase": "LLM 模型與推論",
+    "company": "rtk-ai",
+    "language": "Rust",
+    "changeType": "added",
+    "summary": "新收錄開源項目（AI / LLM / ML · rtk-ai · ★ 91,086）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "rtk-ai/rtk"
+      }
+    ],
+    "stars": 91086,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "gohugoio__hugo",
+    "fullName": "gohugoio/hugo",
+    "htmlUrl": "https://github.com/gohugoio/hugo",
+    "subject": "設計 / 生產力 / 商業應用",
+    "useCase": "商業應用、ERP 與低代碼",
+    "company": "gohugoio",
+    "language": "Go",
+    "changeType": "added",
+    "summary": "新收錄開源項目（設計 / 生產力 / 商業應用 · gohugoio · ★ 91,048）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "gohugoio/hugo"
+      }
+    ],
+    "stars": 91048,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "datawhalechina__hello-agents",
+    "fullName": "datawhalechina/hello-agents",
+    "htmlUrl": "https://github.com/datawhalechina/hello-agents",
+    "subject": "AI / LLM / ML",
+    "useCase": "RAG 與知識檢索",
+    "company": "datawhalechina",
+    "language": "Python",
+    "changeType": "added",
+    "summary": "新收錄開源項目（AI / LLM / ML · datawhalechina · ★ 90,948）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "datawhalechina/hello-agents"
+      }
+    ],
+    "stars": 90948,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "career-ops-hq__career-ops",
+    "fullName": "career-ops-hq/career-ops",
+    "htmlUrl": "https://github.com/career-ops-hq/career-ops",
+    "subject": "AI / LLM / ML",
+    "useCase": "AI Agent 與工作流",
+    "company": "career-ops-hq",
+    "language": "JavaScript",
+    "changeType": "added",
+    "summary": "新收錄開源項目（AI / LLM / ML · career-ops-hq · ★ 90,519）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "career-ops-hq/career-ops"
+      }
+    ],
+    "stars": 90519,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "sveltejs__svelte",
+    "fullName": "sveltejs/svelte",
+    "htmlUrl": "https://github.com/sveltejs/svelte",
+    "subject": "軟件開發 / 全端",
+    "useCase": "前端框架與 UI 元件",
+    "company": "Svelte",
+    "language": "JavaScript",
+    "changeType": "added",
+    "summary": "新收錄開源項目（軟件開發 / 全端 · Svelte · ★ 90,365）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "sveltejs/svelte"
+      }
+    ],
+    "stars": 90365,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "cloudflare__security-audit-skill",
+    "fullName": "cloudflare/security-audit-skill",
+    "htmlUrl": "https://github.com/cloudflare/security-audit-skill",
+    "subject": "軟件開發 / 全端",
+    "useCase": "前端框架與 UI 元件",
+    "company": "Cloudflare",
+    "language": "JavaScript",
+    "changeType": "added",
+    "summary": "新收錄開源項目（軟件開發 / 全端 · Cloudflare · ★ 90,117）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "cloudflare/security-audit-skill"
+      }
+    ],
+    "stars": 90117,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "panjiachen__vue-element-admin",
+    "fullName": "PanJiaChen/vue-element-admin",
+    "htmlUrl": "https://github.com/PanJiaChen/vue-element-admin",
+    "subject": "軟件開發 / 全端",
+    "useCase": "前端框架與 UI 元件",
+    "company": "獨立開發者 / 社群",
+    "language": "Vue",
+    "changeType": "added",
+    "summary": "新收錄開源項目（軟件開發 / 全端 · 獨立開發者 / 社群 · ★ 90,015）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "PanJiaChen/vue-element-admin"
+      }
+    ],
+    "stars": 90015,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "unclecode__crawl4ai",
+    "fullName": "unclecode/crawl4ai",
+    "htmlUrl": "https://github.com/unclecode/crawl4ai",
+    "subject": "AI / LLM / ML",
+    "useCase": "RAG 與知識檢索",
+    "company": "獨立開發者 / 社群",
+    "language": "Python",
+    "changeType": "added",
+    "summary": "新收錄開源項目（AI / LLM / ML · 獨立開發者 / 社群 · ★ 89,395）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "unclecode/crawl4ai"
+      }
+    ],
+    "stars": 89395,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "chatgptnextweb__nextchat",
+    "fullName": "ChatGPTNextWeb/NextChat",
+    "htmlUrl": "https://github.com/ChatGPTNextWeb/NextChat",
+    "subject": "AI / LLM / ML",
+    "useCase": "LLM 模型與推論",
+    "company": "ChatGPTNextWeb",
+    "language": "TypeScript",
+    "changeType": "added",
+    "summary": "新收錄開源項目（AI / LLM / ML · ChatGPTNextWeb · ★ 88,983）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "ChatGPTNextWeb/NextChat"
+      }
+    ],
+    "stars": 88983,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "bregman-arie__devops-exercises",
+    "fullName": "bregman-arie/devops-exercises",
+    "htmlUrl": "https://github.com/bregman-arie/devops-exercises",
+    "subject": "雲端 / DevOps / 基礎設施",
+    "useCase": "數據庫與存儲引擎",
+    "company": "獨立開發者 / 社群",
+    "language": "Python",
+    "changeType": "added",
+    "summary": "新收錄開源項目（雲端 / DevOps / 基礎設施 · 獨立開發者 / 社群 · ★ 87,224）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "bregman-arie/devops-exercises"
+      }
+    ],
+    "stars": 87224,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "lobehub__lobehub",
+    "fullName": "lobehub/lobehub",
+    "htmlUrl": "https://github.com/lobehub/lobehub",
+    "subject": "AI / LLM / ML",
+    "useCase": "AI Agent 與工作流",
+    "company": "lobehub",
+    "language": "TypeScript",
+    "changeType": "added",
+    "summary": "新收錄開源項目（AI / LLM / ML · lobehub · ★ 86,906）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "lobehub/lobehub"
+      }
+    ],
+    "stars": 86906,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "bytedance__deer-flow",
+    "fullName": "bytedance/deer-flow",
+    "htmlUrl": "https://github.com/bytedance/deer-flow",
+    "subject": "AI / LLM / ML",
+    "useCase": "AI Agent 與工作流",
+    "company": "ByteDance",
+    "language": "Python",
+    "changeType": "added",
+    "summary": "新收錄開源項目（AI / LLM / ML · ByteDance · ★ 86,772）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "bytedance/deer-flow"
+      }
+    ],
+    "stars": 86772,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "dopplerhq__awesome-interview-questions",
+    "fullName": "DopplerHQ/awesome-interview-questions",
+    "htmlUrl": "https://github.com/DopplerHQ/awesome-interview-questions",
+    "subject": "教育 / 精選資源",
+    "useCase": "技術教程、面試與 Awesome 清單",
+    "company": "DopplerHQ",
+    "language": "Unknown",
+    "changeType": "archived",
+    "summary": "新收錄開源項目（教育 / 精選資源 · DopplerHQ · ★ 86,176）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "DopplerHQ/awesome-interview-questions"
+      }
+    ],
+    "stars": 86176,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "mlabonne__llm-course",
+    "fullName": "mlabonne/llm-course",
+    "htmlUrl": "https://github.com/mlabonne/llm-course",
+    "subject": "AI / LLM / ML",
+    "useCase": "LLM 模型與推論",
+    "company": "獨立開發者 / 社群",
+    "language": "Unknown",
+    "changeType": "added",
+    "summary": "新收錄開源項目（AI / LLM / ML · 獨立開發者 / 社群 · ★ 85,950）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "mlabonne/llm-course"
+      }
+    ],
+    "stars": 85950,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "developer-y__cs-video-courses",
+    "fullName": "Developer-Y/cs-video-courses",
+    "htmlUrl": "https://github.com/Developer-Y/cs-video-courses",
+    "subject": "科學研究 / 數據分析",
+    "useCase": "生物資訊與醫療 AI",
+    "company": "獨立開發者 / 社群",
+    "language": "Unknown",
+    "changeType": "added",
+    "summary": "新收錄開源項目（科學研究 / 數據分析 · 獨立開發者 / 社群 · ★ 85,257）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "Developer-Y/cs-video-courses"
+      }
+    ],
+    "stars": 85257,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "ruvnet__ruflo",
+    "fullName": "ruvnet/ruflo",
+    "htmlUrl": "https://github.com/ruvnet/ruflo",
+    "subject": "AI / LLM / ML",
+    "useCase": "AI Agent 與工作流",
+    "company": "獨立開發者 / 社群",
+    "language": "TypeScript",
+    "changeType": "added",
+    "summary": "新收錄開源項目（AI / LLM / ML · 獨立開發者 / 社群 · ★ 85,157）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "ruvnet/ruflo"
+      }
+    ],
+    "stars": 85157,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "unslothai__unsloth",
+    "fullName": "unslothai/unsloth",
+    "htmlUrl": "https://github.com/unslothai/unsloth",
+    "subject": "AI / LLM / ML",
+    "useCase": "多模態與生成式 AI",
+    "company": "unslothai",
+    "language": "Python",
+    "changeType": "added",
+    "summary": "新收錄開源項目（AI / LLM / ML · unslothai · ★ 85,137）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "unslothai/unsloth"
+      }
+    ],
+    "stars": 85137,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  },
+  {
+    "scanRunId": "scan_2026-12-25T05-36-59-366Z",
+    "repoKey": "macrozheng__mall",
+    "fullName": "macrozheng/mall",
+    "htmlUrl": "https://github.com/macrozheng/mall",
+    "subject": "雲端 / DevOps / 基礎設施",
+    "useCase": "數據庫與存儲引擎",
+    "company": "獨立開發者 / 社群",
+    "language": "Java",
+    "changeType": "added",
+    "summary": "新收錄開源項目（雲端 / DevOps / 基礎設施 · 獨立開發者 / 社群 · ★ 85,128）",
+    "changes": [
+      {
+        "field": "status",
+        "label": "新增收錄",
+        "before": "",
+        "after": "macrozheng/mall"
+      }
+    ],
+    "stars": 85128,
+    "starsDelta": 0,
+    "detectedAt": "2026-12-25T05:39:32.370Z"
+  }
+]

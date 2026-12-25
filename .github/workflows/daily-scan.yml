@@ -1,0 +1,49 @@
+name: Daily GitHub Open-Source Scan
+
+on:
+  schedule:
+    # Runs every day at 02:00 UTC (10:00 Hong Kong Time)
+    - cron: '0 2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  daily-scan:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout GitHub-open
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Run daily GitHub open-source catalog & diff scan
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/scan-github.mjs --trigger-source=github_actions --max-recheck=300
+
+      - name: Commit updated catalog, changelog, and CATALOG.md
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/catalog.json data/changelog.json data/summary.json CATALOG.md
+          if git diff --cached --quiet; then
+            echo "No changes detected in daily scan."
+          else
+            git commit -m "chore(scan): daily GitHub-open catalog & diff update ($(date -u +%Y-%m-%d))"
+            git push
+          fi
+
+      - name: Trigger live web dashboard idempotent snapshot sync
+        if: ${{ vars.CLOUD_RUN_SYNC_URL != '' }}
+        env:
+          CLOUD_RUN_SYNC_URL: ${{ vars.CLOUD_RUN_SYNC_URL }}
+        run: |
+          sleep 6
+          curl -fsSL -X POST "${CLOUD_RUN_SYNC_URL%/}/api/cron/sync" \
+            -H "Content-Type: application/json" \
+            -d '{"source":"github_actions"}'

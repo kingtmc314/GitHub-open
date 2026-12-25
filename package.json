@@ -1,0 +1,33 @@
+{
+  "name": "github-open",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "GitHub-open: Comprehensive GitHub open-source repository catalog, multi-dimensional classifier (subject, use case, company, language, license), and automated daily update/modify/delete tracker.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "start": "node server.js",
+    "scan": "node scripts/scan-github.mjs",
+    "lint:rules": "eslint firestore.rules"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "firebase": "^11.10.0",
+    "firebase-admin": "^13.4.0",
+    "lucide-react": "^0.525.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@firebase/eslint-plugin-security-rules": "0.0.2",
+    "@tailwindcss/vite": "^4.1.11",
+    "@types/react": "^19.1.8",
+    "@types/react-dom": "^19.1.6",
+    "@vitejs/plugin-react": "^4.6.0",
+    "eslint": "^9.0.0",
+    "tailwindcss": "^4.1.11",
+    "typescript": "^5.8.3",
+    "vite": "^7.0.4"
+  }
+}

@@ -1,0 +1,213 @@
+rules_version = '2';
+
+// Assumed Data Model:
+// - Collection repositories (ID: normalized owner__repo):
+//     Public open-source GitHub catalog managed exclusively by server (firebase-admin). Contains zero PII.
+// - Collection changeLogs (ID: scanRunId__repoKey__idx):
+//     Public immutable daily diff ledger managed exclusively by server (firebase-admin). Contains zero PII.
+// - Collection scanRuns (ID: runId):
+//     Public daily scan execution summaries managed exclusively by server (firebase-admin). Contains zero PII.
+// - Collection watchlistTargets (ID: uid__type__normalizedValue, max 200 chars):
+//     fields: ownerId (string, required, immutable, 1..128), targetType (string, required, immutable, 'repo'|'org'|'topic'),
+//             value (string, required, immutable, 1..160, strict per-type format rejecting path traversal),
+//             label (string, required, <=120), preferredSubject (string, required, <=80), notes (string, required, <=400),
+//             enabled (bool, required), createdAt (ISO-8601 string, required, immutable, 20..40),
+//             updatedAt (ISO-8601 string, required, 20..40)
+// - Collection bookmarks (ID: uid__repoKey, max 220 chars):
+//     fields: ownerId (string, required, immutable, 1..128), repoKey (string, required, immutable, 1..200, existing repository),
+//             fullName (string, required, 1..200), subject (string, required, <=80), company (string, required, <=80),
+//             note (string, required, <=500), createdAt (ISO-8601 string, required, immutable, 20..40),
+//             updatedAt (ISO-8601 string, required, 20..40)
+//
+// Access Matrix:
+// - repositories:     get/list: public (read-only open-source catalog, no PII); create/update/delete: server only (deny client writes)
+// - changeLogs:       get/list: public (read-only open-source diffs, no PII); create/update/delete: server only (deny client writes)
+// - scanRuns:         get/list: public (read-only scan stats, no PII); create/update/delete: server only (deny client writes)
+// - watchlistTargets: get: authenticated owner with uid__ doc ID prefix (allows non-existent lookup safely);
+//                     list: authenticated owner (resource.data.ownerId == request.auth.uid);
+//                     create: authenticated owner with uid__ doc ID prefix + strict per-type schema validation;
+//                     update: authenticated owner with uid__ doc ID prefix -> mutable [label, preferredSubject, notes, enabled, updatedAt],
+//                             immutable [ownerId, targetType, value, createdAt];
+//                     delete: authenticated owner with uid__ doc ID prefix
+// - bookmarks:        get: authenticated owner with uid__ doc ID prefix (allows non-existent lookup safely);
+//                     list: authenticated owner (resource.data.ownerId == request.auth.uid);
+//                     create: authenticated owner with uid__ doc ID prefix + schema validation + referenced repository exists;
+//                     update: authenticated owner with uid__ doc ID prefix -> mutable [fullName, subject, company, note, updatedAt],
+//                             immutable [ownerId, repoKey, createdAt];
+//                     delete: authenticated owner with uid__ doc ID prefix
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    function isResourceOwner() {
+      return isAuthenticated() && resource.data.ownerId == request.auth.uid;
+    }
+
+    function isIncomingOwner() {
+      return isAuthenticated() && request.resource.data.ownerId == request.auth.uid;
+    }
+
+    function hasOwnerIdPrefix(docId, maxLen) {
+      return isAuthenticated()
+        && docId.size() > request.auth.uid.size() + 2
+        && docId.size() <= maxLen
+        && docId[0:request.auth.uid.size() + 2] == request.auth.uid + '__';
+    }
+
+    function areImmutableFieldsUnchanged(fields) {
+      return !request.resource.data.diff(resource.data).affectedKeys().hasAny(fields);
+    }
+
+    function isIsoTimestampString(val) {
+      return val is string
+        && val.size() >= 20
+        && val.size() <= 40
+        && val.matches('^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}([.][0-9]{1,6})?(Z|[+-][0-9]{2}:[0-9]{2})$');
+    }
+
+    function isValidWatchlistValue(targetType, value) {
+      return value is string
+        && value.size() >= 1
+        && value.size() <= 160
+        && (
+          (
+            targetType == 'repo'
+            && value.matches('^[a-zA-Z0-9._-]+/[a-zA-Z0-9._-]+$')
+            && !value.matches('^[.]{1,2}/.*')
+            && !value.matches('.*/[.]{1,2}$')
+          )
+          || (
+            targetType in ['org', 'topic']
+            && value.matches('^[a-zA-Z0-9._-]+$')
+            && !(value in ['.', '..'])
+          )
+        );
+    }
+
+    function isValidWatchlistTarget(data) {
+      return data.keys().hasAll([
+          'ownerId',
+          'targetType',
+          'value',
+          'label',
+          'preferredSubject',
+          'notes',
+          'enabled',
+          'createdAt',
+          'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'ownerId',
+          'targetType',
+          'value',
+          'label',
+          'preferredSubject',
+          'notes',
+          'enabled',
+          'createdAt',
+          'updatedAt'
+        ])
+        && data.ownerId is string && data.ownerId.size() >= 1 && data.ownerId.size() <= 128
+        && data.targetType is string && data.targetType in ['repo', 'org', 'topic']
+        && isValidWatchlistValue(data.targetType, data.value)
+        && data.label is string && data.label.size() <= 120
+        && data.preferredSubject is string && data.preferredSubject.size() <= 80
+        && data.notes is string && data.notes.size() <= 400
+        && data.enabled is bool
+        && isIsoTimestampString(data.createdAt)
+        && isIsoTimestampString(data.updatedAt);
+    }
+
+    function isValidBookmark(data) {
+      return data.keys().hasAll([
+          'ownerId',
+          'repoKey',
+          'fullName',
+          'subject',
+          'company',
+          'note',
+          'createdAt',
+          'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'ownerId',
+          'repoKey',
+          'fullName',
+          'subject',
+          'company',
+          'note',
+          'createdAt',
+          'updatedAt'
+        ])
+        && data.ownerId is string && data.ownerId.size() >= 1 && data.ownerId.size() <= 128
+        && data.repoKey is string && data.repoKey.size() >= 1 && data.repoKey.size() <= 200
+        && data.repoKey.matches('^[a-z0-9._-]+$')
+        && !(data.repoKey in ['.', '..'])
+        && data.fullName is string && data.fullName.size() >= 1 && data.fullName.size() <= 200
+        && data.subject is string && data.subject.size() <= 80
+        && data.company is string && data.company.size() <= 80
+        && data.note is string && data.note.size() <= 500
+        && isIsoTimestampString(data.createdAt)
+        && isIsoTimestampString(data.updatedAt);
+    }
+
+    // Server-managed public open-source catalog (zero PII)
+    match /repositories/{repoId} {
+      allow get, list: if true;
+      allow create, update, delete: if false;
+    }
+
+    // Server-managed public daily change diff ledger (zero PII)
+    match /changeLogs/{logId} {
+      allow get, list: if true;
+      allow create, update, delete: if false;
+    }
+
+    // Server-managed public daily scan execution summaries (zero PII)
+    match /scanRuns/{runId} {
+      allow get, list: if true;
+      allow create, update, delete: if false;
+    }
+
+    // User-owned custom daily scan targets (deterministic uid__ doc ID binding prevents squatting/oracle)
+    match /watchlistTargets/{targetId} {
+      allow get: if hasOwnerIdPrefix(targetId, 200)
+        && (resource == null || resource.data.ownerId == request.auth.uid);
+      allow list: if isResourceOwner();
+      allow create: if hasOwnerIdPrefix(targetId, 200)
+        && isIncomingOwner()
+        && isValidWatchlistTarget(request.resource.data);
+      allow update: if hasOwnerIdPrefix(targetId, 200)
+        && isResourceOwner()
+        && areImmutableFieldsUnchanged(['ownerId', 'targetType', 'value', 'createdAt'])
+        && isValidWatchlistTarget(request.resource.data);
+      allow delete: if hasOwnerIdPrefix(targetId, 200)
+        && isResourceOwner();
+    }
+
+    // User-owned repository bookmarks and notes (deterministic uid__ doc ID binding + repo existence check)
+    match /bookmarks/{bookmarkId} {
+      allow get: if hasOwnerIdPrefix(bookmarkId, 220)
+        && (resource == null || resource.data.ownerId == request.auth.uid);
+      allow list: if isResourceOwner();
+      allow create: if hasOwnerIdPrefix(bookmarkId, 220)
+        && isIncomingOwner()
+        && isValidBookmark(request.resource.data)
+        && exists(/databases/$(database)/documents/repositories/$(request.resource.data.repoKey));
+      allow update: if hasOwnerIdPrefix(bookmarkId, 220)
+        && isResourceOwner()
+        && areImmutableFieldsUnchanged(['ownerId', 'repoKey', 'createdAt'])
+        && isValidBookmark(request.resource.data);
+      allow delete: if hasOwnerIdPrefix(bookmarkId, 220)
+        && isResourceOwner();
+    }
+
+    // Default deny all other paths
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

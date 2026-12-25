@@ -1,0 +1,190 @@
+{
+  "entities": {
+    "Repository": {
+      "title": "Open Source Repository",
+      "description": "Tracked GitHub open-source repository with multi-dimensional classification and daily diff status.",
+      "type": "object",
+      "properties": {
+        "repoKey": { "type": "string", "maxLength": 200 },
+        "githubId": { "type": "number" },
+        "fullName": { "type": "string", "maxLength": 200 },
+        "name": { "type": "string", "maxLength": 120 },
+        "owner": { "type": "string", "maxLength": 100 },
+        "ownerAvatar": { "type": "string", "maxLength": 400 },
+        "ownerType": { "type": "string", "maxLength": 32 },
+        "htmlUrl": { "type": "string", "maxLength": 400 },
+        "homepage": { "type": "string", "maxLength": 400 },
+        "description": { "type": "string", "maxLength": 1500 },
+        "subject": { "type": "string", "maxLength": 80 },
+        "useCase": { "type": "string", "maxLength": 80 },
+        "company": { "type": "string", "maxLength": 80 },
+        "companyCategory": { "type": "string", "maxLength": 40 },
+        "language": { "type": "string", "maxLength": 60 },
+        "license": { "type": "string", "maxLength": 80 },
+        "topics": { "type": "array" },
+        "tags": { "type": "array" },
+        "stars": { "type": "number" },
+        "starsDelta": { "type": "number" },
+        "forks": { "type": "number" },
+        "openIssues": { "type": "number" },
+        "watchers": { "type": "number" },
+        "defaultBranch": { "type": "string", "maxLength": 80 },
+        "latestRelease": { "type": "string", "maxLength": 120 },
+        "status": { "type": "string", "maxLength": 24 },
+        "lastChangeType": { "type": "string", "maxLength": 24 },
+        "lastChangeSummary": { "type": "string", "maxLength": 500 },
+        "lastChanges": { "type": "array" },
+        "sourceType": { "type": "string", "maxLength": 32 },
+        "archived": { "type": "boolean" },
+        "disabled": { "type": "boolean" },
+        "createdAt": { "type": "string", "maxLength": 40 },
+        "updatedAt": { "type": "string", "maxLength": 40 },
+        "pushedAt": { "type": "string", "maxLength": 40 },
+        "firstSeenAt": { "type": "string", "maxLength": 40 },
+        "lastScannedAt": { "type": "string", "maxLength": 40 },
+        "lastChangedAt": { "type": "string", "maxLength": 40 },
+        "deletedAt": { "type": "string", "maxLength": 40 }
+      },
+      "required": [
+        "repoKey",
+        "fullName",
+        "owner",
+        "name",
+        "htmlUrl",
+        "subject",
+        "useCase",
+        "company",
+        "language",
+        "status",
+        "lastChangeType",
+        "stars",
+        "lastScannedAt"
+      ]
+    },
+    "ChangeLog": {
+      "title": "Daily Repository Change Log",
+      "description": "Immutable daily diff entry capturing repository additions, updates, metadata modifications, archiving, or deletions.",
+      "type": "object",
+      "properties": {
+        "scanRunId": { "type": "string", "maxLength": 80 },
+        "repoKey": { "type": "string", "maxLength": 200 },
+        "fullName": { "type": "string", "maxLength": 200 },
+        "htmlUrl": { "type": "string", "maxLength": 400 },
+        "subject": { "type": "string", "maxLength": 80 },
+        "useCase": { "type": "string", "maxLength": 80 },
+        "company": { "type": "string", "maxLength": 80 },
+        "language": { "type": "string", "maxLength": 60 },
+        "changeType": { "type": "string", "maxLength": 24 },
+        "summary": { "type": "string", "maxLength": 500 },
+        "changes": { "type": "array" },
+        "stars": { "type": "number" },
+        "starsDelta": { "type": "number" },
+        "detectedAt": { "type": "string", "maxLength": 40 }
+      },
+      "required": [
+        "scanRunId",
+        "repoKey",
+        "fullName",
+        "changeType",
+        "summary",
+        "detectedAt"
+      ]
+    },
+    "ScanRun": {
+      "title": "Daily Scan Execution Record",
+      "description": "Summary metadata and counters for each scheduled or manual GitHub catalog scan.",
+      "type": "object",
+      "properties": {
+        "runId": { "type": "string", "maxLength": 80 },
+        "triggerSource": { "type": "string", "maxLength": 32 },
+        "status": { "type": "string", "maxLength": 24 },
+        "startedAt": { "type": "string", "maxLength": 40 },
+        "completedAt": { "type": "string", "maxLength": 40 },
+        "totalScanned": { "type": "number" },
+        "addedCount": { "type": "number" },
+        "updatedCount": { "type": "number" },
+        "modifiedCount": { "type": "number" },
+        "deletedCount": { "type": "number" },
+        "archivedCount": { "type": "number" },
+        "unchangedCount": { "type": "number" },
+        "errorCount": { "type": "number" },
+        "notes": { "type": "string", "maxLength": 500 }
+      },
+      "required": [
+        "runId",
+        "triggerSource",
+        "status",
+        "startedAt",
+        "totalScanned"
+      ]
+    },
+    "WatchlistTarget": {
+      "title": "Custom Watchlist Target",
+      "description": "User-defined GitHub repository, organization, or topic query tracked during daily scans.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "maxLength": 128 },
+        "targetType": { "type": "string", "pattern": "^(repo|org|topic)$" },
+        "value": { "type": "string", "maxLength": 160, "pattern": "^[a-zA-Z0-9._/-]+$" },
+        "label": { "type": "string", "maxLength": 120 },
+        "preferredSubject": { "type": "string", "maxLength": 80 },
+        "notes": { "type": "string", "maxLength": 400 },
+        "enabled": { "type": "boolean" },
+        "createdAt": { "type": "string", "maxLength": 40 },
+        "updatedAt": { "type": "string", "maxLength": 40 }
+      },
+      "required": [
+        "ownerId",
+        "targetType",
+        "value",
+        "enabled",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "Bookmark": {
+      "title": "Repository Bookmark",
+      "description": "User's personal saved repository bookmark with optional classification note.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "maxLength": 128 },
+        "repoKey": { "type": "string", "maxLength": 200 },
+        "fullName": { "type": "string", "maxLength": 200 },
+        "subject": { "type": "string", "maxLength": 80 },
+        "company": { "type": "string", "maxLength": 80 },
+        "note": { "type": "string", "maxLength": 500 },
+        "createdAt": { "type": "string", "maxLength": 40 },
+        "updatedAt": { "type": "string", "maxLength": 40 }
+      },
+      "required": [
+        "ownerId",
+        "repoKey",
+        "fullName",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/repositories/{repoId}": {
+      "schema": "Repository",
+      "description": "Publicly readable catalog of classified GitHub open-source repositories; server-managed writes only."
+    },
+    "/changeLogs/{logId}": {
+      "schema": "ChangeLog",
+      "description": "Publicly readable daily diff history of added, updated, modified, archived, and deleted repositories; server-managed writes only."
+    },
+    "/scanRuns/{runId}": {
+      "schema": "ScanRun",
+      "description": "Publicly readable daily scan run history and counters; server-managed writes only."
+    },
+    "/watchlistTargets/{targetId}": {
+      "schema": "WatchlistTarget",
+      "description": "User-owned custom GitHub repositories, organizations, or topics added to the daily scanner."
+    },
+    "/bookmarks/{bookmarkId}": {
+      "schema": "Bookmark",
+      "description": "User-owned repository bookmarks and personal notes."
+    }
+  }
+}
