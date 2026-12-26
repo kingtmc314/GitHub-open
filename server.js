@@ -629,6 +629,187 @@ app.post('/api/cron/sync', async (req, res) => {
   }
 });
 
+// Auto-refresh helper state (protects GitHub API quota across all open browser tabs)
+let lastAutoSnapshotCheckMs = 0;
+let lastAutoLiveRefreshMs = 0;
+let autoRefreshInFlight = null;
+const SNAPSHOT_CHECK_COOLDOWN_MS = 60_000; // 1 minute
+const LIVE_REFRESH_COOLDOWN_MS = 10 * 60_000; // 10 minutes (6 repos / 10 min <= 36 req/hr safe unauth quota)
+
+async function performAutoRefreshCycle() {
+  const nowMs = Date.now();
+  const checkedAt = new Date(nowMs).toISOString();
+  let snapshotSynced = false;
+  let syncedRepositories = 0;
+  let liveRefreshedCount = 0;
+  let changedCount = 0;
+
+  // 1. Check if GitHub-open repository has a newer daily snapshot not yet in Firestore
+  if (nowMs - lastAutoSnapshotCheckMs >= SNAPSHOT_CHECK_COOLDOWN_MS) {
+    lastAutoSnapshotCheckMs = nowMs;
+    try {
+      const sumRes = await fetch(`${TRUSTED_GITHUB_RAW_BASE}/summary.json?t=${nowMs}`);
+      if (sumRes.ok) {
+        const summary = await sumRes.json();
+        const runId = String(summary?.runId || '');
+        if (/^scan_[0-9T-]+Z$/.test(runId)) {
+          const existingRun = await db.collection('scanRuns').doc(runId).get();
+          if (!existingRun.exists) {
+            const [catRes, logRes] = await Promise.all([
+              fetch(`${TRUSTED_GITHUB_RAW_BASE}/catalog.json?t=${nowMs}`),
+              fetch(`${TRUSTED_GITHUB_RAW_BASE}/changelog.json?t=${nowMs}`),
+            ]);
+            if (catRes.ok) {
+              const catalog = await catRes.json();
+              const changelog = logRes.ok ? await logRes.json() : [];
+              if (Array.isArray(catalog) && catalog.length > 0) {
+                const ops = [];
+                for (const repo of catalog) {
+                  if (!repo?.fullName || !isSafeRepoFullName(repo.fullName)) continue;
+                  const key = repo.repoKey || normalizeRepoKey(repo.fullName);
+                  ops.push({
+                    ref: db.collection('repositories').doc(key),
+                    data: { ...repo, repoKey: key },
+                  });
+                }
+                const recentLogs = (Array.isArray(changelog) ? changelog : []).slice(0, 250);
+                recentLogs.forEach((log, idx) => {
+                  if (!log?.repoKey) return;
+                  const logId = makeChangeLogId(log.scanRunId || runId, log.repoKey, idx);
+                  ops.push({
+                    ref: db.collection('changeLogs').doc(logId),
+                    data: {
+                      scanRunId: log.scanRunId || runId,
+                      repoKey: log.repoKey,
+                      fullName: log.fullName || '',
+                      htmlUrl: log.htmlUrl || '',
+                      subject: log.subject || '',
+                      useCase: log.useCase || '',
+                      company: log.company || '',
+                      language: log.language || 'Unknown',
+                      changeType: log.changeType || 'added',
+                      summary: log.summary || '',
+                      changes: Array.isArray(log.changes) ? log.changes.slice(0, 8) : [],
+                      stars: Number(log.stars || 0),
+                      starsDelta: Number(log.starsDelta || 0),
+                      detectedAt: log.detectedAt || checkedAt,
+                    },
+                  });
+                });
+                ops.push({
+                  ref: db.collection('scanRuns').doc(runId),
+                  data: {
+                    runId,
+                    triggerSource: summary?.triggerSource || 'scheduled',
+                    status: 'completed',
+                    startedAt: summary?.startedAt || checkedAt,
+                    completedAt: summary?.completedAt || new Date().toISOString(),
+                    totalScanned: Number(summary?.totalScanned || catalog.length),
+                    addedCount: Number(summary?.addedCount || 0),
+                    updatedCount: Number(summary?.updatedCount || 0),
+                    modifiedCount: Number(summary?.modifiedCount || 0),
+                    deletedCount: Number(summary?.deletedCount || 0),
+                    archivedCount: Number(summary?.archivedCount || 0),
+                    unchangedCount: Number(summary?.unchangedCount || 0),
+                    errorCount: Number(summary?.errorCount || 0),
+                    notes:
+                      summary?.notes ||
+                      `自動刷新同步最新掃描快照（共 ${catalog.length} 個項目）。`,
+                  },
+                });
+                await commitBatches(ops);
+                snapshotSynced = true;
+                syncedRepositories = catalog.length;
+              }
+            }
+          }
+        }
+      }
+    } catch (err) {
+      console.error('Auto-refresh snapshot check failed:', err?.message || err);
+    }
+  }
+
+  // 2. Periodically refresh the 6 oldest-scanned tracked repositories directly from GitHub
+  if (nowMs - lastAutoLiveRefreshMs >= LIVE_REFRESH_COOLDOWN_MS) {
+    lastAutoLiveRefreshMs = nowMs;
+    try {
+      const oldestSnap = await db
+        .collection('repositories')
+        .orderBy('lastScannedAt', 'asc')
+        .limit(6)
+        .get();
+
+      const nowIso = new Date().toISOString();
+      const runId = `auto_${nowIso.replace(/[:.]/g, '-')}`;
+      const ops = [];
+      let idx = 0;
+
+      for (const docSnap of oldestSnap.docs) {
+        const prev = docSnap.data();
+        if (!isSafeRepoFullName(prev?.fullName)) continue;
+        const [owner, repoName] = prev.fullName.split('/');
+        const ghRes = await fetchGitHubJson(
+          `/repos/${encodeURIComponent(owner)}/${encodeURIComponent(repoName)}`
+        );
+        if (ghRes.rateLimited) break;
+
+        const next =
+          ghRes.notFound || !ghRes.data?.full_name
+            ? null
+            : normalizeGitHubRepo(ghRes.data, {
+                nowIso,
+                hintSubject: prev.subject || '',
+                sourceType: prev.sourceType || 'catalog',
+              });
+
+        const { record, changeLog, changeType } = diffRepository(prev, next, runId, nowIso);
+        liveRefreshedCount++;
+        ops.push({ ref: db.collection('repositories').doc(docSnap.id), data: record });
+        if (changeLog && changeType !== 'unchanged') {
+          changedCount++;
+          ops.push({
+            ref: db.collection('changeLogs').doc(makeChangeLogId(runId, docSnap.id, idx++)),
+            data: changeLog,
+          });
+        }
+      }
+
+      if (ops.length > 0) {
+        await commitBatches(ops);
+      }
+    } catch (err) {
+      console.error('Auto-refresh live probe failed:', err?.message || err);
+    }
+  }
+
+  return {
+    ok: true,
+    checkedAt,
+    snapshotSynced,
+    syncedRepositories,
+    liveRefreshedCount,
+    changedCount,
+    nextLiveRefreshAt: new Date(lastAutoLiveRefreshMs + LIVE_REFRESH_COOLDOWN_MS).toISOString(),
+  };
+}
+
+// Public rate-limited auto-refresh endpoint called automatically by open browser dashboards
+app.post('/api/auto-refresh', async (_req, res) => {
+  try {
+    if (!autoRefreshInFlight) {
+      autoRefreshInFlight = performAutoRefreshCycle().finally(() => {
+        autoRefreshInFlight = null;
+      });
+    }
+    const result = await autoRefreshInFlight;
+    return res.json(result);
+  } catch (err) {
+    console.error('Auto-refresh error:', err);
+    return res.status(500).json({ error: err?.message || '自動刷新失敗' });
+  }
+});
+
 // Serve Vite-built SPA
 const distDir = path.join(__dirname, 'dist');
 if (fs.existsSync(distDir)) {

@@ -1,4 +1,4 @@
-import React, { useEffect, useMemo, useState } from 'react';
+import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
   collection,
   deleteDoc,
@@ -36,9 +36,13 @@ import {
   Layers,
   ChevronLeft,
   ChevronRight,
+  ChevronDown,
   CheckCircle2,
   AlertTriangle,
   Sparkles,
+  Pause,
+  Play,
+  Timer,
 } from 'lucide-react';
 import {
   auth,
@@ -84,6 +88,36 @@ const DEFAULT_FILTERS: FilterState = {
   sourceType: 'ALL',
   sortBy: 'stars',
 };
+
+const AUTO_REFRESH_OPTIONS = [
+  { seconds: 60, label: '每 1 分鐘' },
+  { seconds: 300, label: '每 5 分鐘' },
+  { seconds: 900, label: '每 15 分鐘' },
+  { seconds: 1800, label: '每 30 分鐘' },
+  { seconds: 3600, label: '每 1 小時' },
+  { seconds: 0, label: '關閉自動刷新' },
+] as const;
+
+const AUTO_REFRESH_STORAGE_KEY = 'github_open_auto_refresh_sec';
+
+function loadInitialAutoRefreshSec(): number {
+  try {
+    const raw = window.localStorage.getItem(AUTO_REFRESH_STORAGE_KEY);
+    if (raw === null) return 300;
+    const parsed = Number(raw);
+    if (AUTO_REFRESH_OPTIONS.some((o) => o.seconds === parsed)) return parsed;
+  } catch {
+    // Ignore storage errors in restricted environments
+  }
+  return 300;
+}
+
+function formatCountdown(totalSec: number): string {
+  const s = Math.max(0, Math.floor(totalSec));
+  const mins = Math.floor(s / 60);
+  const secs = s % 60;
+  return `${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
+}
 
 const LANGUAGE_DOT_COLORS: Record<string, string> = {
   Python: 'bg-blue-500',
@@ -135,12 +169,160 @@ export default function App() {
   const [checkingRepo, setCheckingRepo] = useState(false);
   const [toast, setToast] = useState<{ type: 'ok' | 'err'; text: string } | null>(null);
 
-  const showToast = (type: 'ok' | 'err', text: string) => {
+  // Auto-refresh state
+  const [autoRefreshSec, setAutoRefreshSec] = useState<number>(loadInitialAutoRefreshSec);
+  const [secondsLeft, setSecondsLeft] = useState<number>(loadInitialAutoRefreshSec);
+  const [autoRefreshing, setAutoRefreshing] = useState(false);
+  const [lastAutoRefreshedAt, setLastAutoRefreshedAt] = useState<string>('');
+  const [showAutoRefreshMenu, setShowAutoRefreshMenu] = useState(false);
+  const [, setClockTick] = useState(0);
+  const autoRefreshMenuRef = useRef<HTMLDivElement | null>(null);
+  const autoRefreshBusyRef = useRef(false);
+  const lastRefreshEpochRef = useRef<number>(Date.now());
+
+  const showToast = useCallback((type: 'ok' | 'err', text: string) => {
     setToast({ type, text });
     window.setTimeout(() => {
       setToast((prev) => (prev?.text === text ? null : prev));
     }, 4500);
+  }, []);
+
+  const triggerAutoRefresh = useCallback(
+    async (manualFeedback = false) => {
+      if (autoRefreshBusyRef.current) return;
+      autoRefreshBusyRef.current = true;
+      setAutoRefreshing(true);
+      try {
+        const res = await fetch('/api/auto-refresh', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+        });
+        const data = await res.json();
+        const checkedAt = data?.checkedAt || new Date().toISOString();
+        setLastAutoRefreshedAt(checkedAt);
+        lastRefreshEpochRef.current = Date.now();
+        setClockTick((t) => t + 1);
+
+        if (res.ok) {
+          if (data.snapshotSynced) {
+            showToast(
+              'ok',
+              `自動刷新完成：已同步最新掃描快照（共 ${Number(data.syncedRepositories || 0).toLocaleString()} 個項目）`
+            );
+          } else if (data.changedCount > 0) {
+            showToast(
+              'ok',
+              `自動刷新完成：檢查了 ${data.liveRefreshedCount} 個項目，偵測到 ${data.changedCount} 項更新／變動`
+            );
+          } else if (manualFeedback) {
+            showToast(
+              'ok',
+              data.liveRefreshedCount > 0
+                ? `刷新完成：已即時核對 ${data.liveRefreshedCount} 個項目，資料已是最新`
+                : '刷新完成：所有開源分類與每日掃描資料已是最新狀態'
+            );
+          }
+        } else if (manualFeedback) {
+          showToast('err', data?.error || '自動刷新檢查失敗');
+        }
+      } catch {
+        if (manualFeedback) {
+          showToast('err', '無法連線刷新服務，請稍後再試');
+        }
+      } finally {
+        autoRefreshBusyRef.current = false;
+        setAutoRefreshing(false);
+      }
+    },
+    [showToast]
+  );
+
+  const selectAutoRefreshInterval = (sec: number) => {
+    setAutoRefreshSec(sec);
+    setSecondsLeft(sec);
+    setShowAutoRefreshMenu(false);
+    try {
+      window.localStorage.setItem(AUTO_REFRESH_STORAGE_KEY, String(sec));
+    } catch {
+      // Ignore storage errors
+    }
+    const opt = AUTO_REFRESH_OPTIONS.find((o) => o.seconds === sec);
+    showToast(
+      'ok',
+      sec === 0
+        ? '已暫停自動刷新（即時資料推播仍維持連線）'
+        : `自動刷新已設為「${opt?.label || `${sec} 秒`}」`
+    );
   };
+
+  // Initial background sync check once on load + periodic relative-time clock tick
+  useEffect(() => {
+    const initialTimer = window.setTimeout(() => {
+      if (autoRefreshSec > 0) {
+        triggerAutoRefresh(false);
+      }
+    }, 1500);
+
+    const clockInterval = window.setInterval(() => {
+      setClockTick((t) => t + 1);
+    }, 30_000);
+
+    return () => {
+      window.clearTimeout(initialTimer);
+      window.clearInterval(clockInterval);
+    };
+  }, [triggerAutoRefresh, autoRefreshSec]);
+
+  // Countdown timer + visibility-aware catch-up
+  useEffect(() => {
+    if (autoRefreshSec <= 0) {
+      setSecondsLeft(0);
+      return;
+    }
+    setSecondsLeft(autoRefreshSec);
+
+    const tick = window.setInterval(() => {
+      if (document.hidden) return;
+      setSecondsLeft((prev) => {
+        if (prev <= 1) {
+          triggerAutoRefresh(false);
+          return autoRefreshSec;
+        }
+        return prev - 1;
+      });
+    }, 1000);
+
+    const onVisibility = () => {
+      if (!document.hidden) {
+        const elapsedSec = (Date.now() - lastRefreshEpochRef.current) / 1000;
+        if (elapsedSec >= autoRefreshSec) {
+          triggerAutoRefresh(false);
+          setSecondsLeft(autoRefreshSec);
+        }
+      }
+    };
+
+    document.addEventListener('visibilitychange', onVisibility);
+    return () => {
+      window.clearInterval(tick);
+      document.removeEventListener('visibilitychange', onVisibility);
+    };
+  }, [autoRefreshSec, triggerAutoRefresh]);
+
+  // Close auto-refresh dropdown when clicking outside
+  useEffect(() => {
+    if (!showAutoRefreshMenu) return;
+    const handleClickOutside = (e: MouseEvent) => {
+      if (
+        autoRefreshMenuRef.current &&
+        !autoRefreshMenuRef.current.contains(e.target as Node)
+      ) {
+        setShowAutoRefreshMenu(false);
+      }
+    };
+    document.addEventListener('mousedown', handleClickOutside);
+    return () => document.removeEventListener('mousedown', handleClickOutside);
+  }, [showAutoRefreshMenu]);
 
   // Subscribe to public catalog collections
   useEffect(() => {
@@ -967,6 +1149,125 @@ export default function App() {
 
           {/* Right Controls */}
           <div className="flex items-center gap-2 shrink-0">
+            {/* Auto-Refresh Control */}
+            <div className="relative" ref={autoRefreshMenuRef}>
+              <button
+                type="button"
+                onClick={() => setShowAutoRefreshMenu((open) => !open)}
+                className={`inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-2 rounded-xl border text-xs font-semibold transition-colors cursor-pointer ${
+                  autoRefreshSec > 0
+                    ? 'bg-emerald-50 text-emerald-800 border-emerald-200 hover:bg-emerald-100/80'
+                    : 'bg-slate-100 text-slate-600 border-slate-200 hover:bg-slate-200/70'
+                }`}
+                title="自動刷新設定（定時檢查最新開源項目更新、修改與刪除）"
+              >
+                <span
+                  className={`w-2 h-2 rounded-full shrink-0 ${
+                    autoRefreshing
+                      ? 'bg-indigo-500 animate-ping'
+                      : autoRefreshSec > 0
+                        ? 'bg-emerald-500 animate-pulse'
+                        : 'bg-slate-400'
+                  }`}
+                />
+                <span className="hidden xl:inline">Auto Refresh</span>
+                <span className="font-mono text-[11px]">
+                  {autoRefreshing
+                    ? '同步中'
+                    : autoRefreshSec > 0
+                      ? formatCountdown(secondsLeft)
+                      : 'OFF'}
+                </span>
+                <ChevronDown className="w-3.5 h-3.5 opacity-70" />
+              </button>
+
+              {showAutoRefreshMenu && (
+                <div className="absolute right-0 mt-2 w-64 rounded-2xl bg-white border border-slate-200 shadow-xl p-3 z-50 space-y-2.5">
+                  <div className="flex items-center justify-between pb-2 border-b border-slate-100">
+                    <div className="flex items-center gap-1.5 text-xs font-bold text-slate-900">
+                      <Timer className="w-3.5 h-3.5 text-indigo-600" />
+                      自動刷新 (Auto Refresh)
+                    </div>
+                    <button
+                      type="button"
+                      onClick={() =>
+                        selectAutoRefreshInterval(autoRefreshSec > 0 ? 0 : 300)
+                      }
+                      className={`inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-semibold cursor-pointer ${
+                        autoRefreshSec > 0
+                          ? 'bg-emerald-100 text-emerald-800'
+                          : 'bg-slate-100 text-slate-600'
+                      }`}
+                    >
+                      {autoRefreshSec > 0 ? (
+                        <>
+                          <Pause className="w-2.5 h-2.5" /> 暫停
+                        </>
+                      ) : (
+                        <>
+                          <Play className="w-2.5 h-2.5" /> 啟用
+                        </>
+                      )}
+                    </button>
+                  </div>
+
+                  <div className="text-[11px] text-slate-500 space-y-0.5">
+                    <div>
+                      上次刷新：
+                      <span className="font-medium text-slate-700">
+                        {lastAutoRefreshedAt ? formatDateTime(lastAutoRefreshedAt) : '啟動中'}
+                      </span>
+                    </div>
+                    <div>
+                      狀態：
+                      <span className="font-medium text-slate-700">
+                        {autoRefreshSec > 0
+                          ? `將於 ${formatCountdown(secondsLeft)} 後自動檢查`
+                          : '已暫停定時刷新（仍即時接收推送）'}
+                      </span>
+                    </div>
+                  </div>
+
+                  <div className="space-y-1">
+                    <div className="text-[11px] font-semibold text-slate-500">刷新頻率</div>
+                    <div className="grid grid-cols-2 gap-1.5">
+                      {AUTO_REFRESH_OPTIONS.map((opt) => {
+                        const active = autoRefreshSec === opt.seconds;
+                        return (
+                          <button
+                            key={opt.seconds}
+                            type="button"
+                            onClick={() => selectAutoRefreshInterval(opt.seconds)}
+                            className={`px-2.5 py-1.5 rounded-lg text-xs font-medium border text-left transition-colors cursor-pointer ${
+                              active
+                                ? 'bg-slate-900 text-white border-slate-900'
+                                : 'bg-white text-slate-700 border-slate-200 hover:bg-slate-50'
+                            }`}
+                          >
+                            {opt.label}
+                          </button>
+                        );
+                      })}
+                    </div>
+                  </div>
+
+                  <button
+                    type="button"
+                    disabled={autoRefreshing}
+                    onClick={() => {
+                      setShowAutoRefreshMenu(false);
+                      triggerAutoRefresh(true);
+                      if (autoRefreshSec > 0) setSecondsLeft(autoRefreshSec);
+                    }}
+                    className="w-full inline-flex items-center justify-center gap-1.5 py-2 px-3 rounded-xl bg-indigo-600 text-white text-xs font-semibold hover:bg-indigo-700 disabled:opacity-50 cursor-pointer"
+                  >
+                    <RefreshCw className={`w-3.5 h-3.5 ${autoRefreshing ? 'animate-spin' : ''}`} />
+                    {autoRefreshing ? '正在刷新資料...' : '立即自動刷新一次'}
+                  </button>
+                </div>
+              )}
+            </div>
+
             <button
               onClick={handleRunLiveScan}
               disabled={scanningNow}
